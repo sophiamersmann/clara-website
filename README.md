@@ -1,3 +1,142 @@
 # clara-website
 
-Personal website, built with Astro. Documentation to follow.
+A personal academic website for Clara Beispiel, built with [Astro](https://astro.build) as plain static HTML. All text lives in files under `content/`, so you can edit it without touching code.
+
+## Run it locally
+
+You need Node 22.23.4 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+Open http://localhost:4321. The page reloads when you save a file.
+
+To build and look at the finished site:
+
+```sh
+npm run build
+npm run preview
+```
+
+`npm run build` writes the site to `dist/` and checks every content file. `npm run check` checks types and templates without building.
+
+## Where content lives
+
+| File | What it holds |
+| --- | --- |
+| `content/profile.json` | Name, role, lede, about text, contact details |
+| `content/publications.json` | The Publications page |
+| `content/news.json` | The News page and the latest three items on the About page |
+| `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
+| `content/legal-notice.md` | Body text of the Legal notice page. Name and address come from `profile.json`. |
+| `content/privacy.md` | Body text of the Privacy page |
+
+Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses lowercase letters, digits, and hyphens.
+
+## Edit the profile
+
+`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, and the first line also shows in the sidebar.
+
+```json
+{
+  "name": "Clara Beispiel",
+  "role": "Historian of queer history",
+  "lede": "One or two sentences shown large at the top of the About page.",
+  "about": ["First paragraph.", "Second paragraph."],
+  "contact": {
+    "email": "clara@beispiel.de",
+    "mastodon": "https://example.social/@clara",
+    "address": ["Institut für Geschichte", "Musterstraße 1", "10115 Berlin"]
+  }
+}
+```
+
+## Add a publication
+
+Add an object to the list in `content/publications.json`. `kind` is `monograph`, `article`, or `general`. `url` is optional and turns the title into a link.
+
+```json
+{
+  "id": "briefe-ohne-absender",
+  "kind": "article",
+  "year": 2026,
+  "title": "Briefe ohne Absender",
+  "venue": "Zeitschrift für Geschlechtergeschichte 14 (2026), S. 45–71",
+  "url": "https://example.com/article"
+}
+```
+
+The page groups entries by `kind` and sorts each group by `year`, newest first.
+
+## Add a news item
+
+Add an object to the list in `content/news.json`. Every item has `id`, `kind`, `date`, `title`, and `text`. The other fields depend on `kind`:
+
+| `kind` | Extra fields | Link on the page |
+| --- | --- | --- |
+| `event` | `location` (required), `url` (optional) | `url`, if given |
+| `interview` | `url` (optional) | `url`, if given |
+| `publication` | `publication` (required) | The matching entry on the Publications page |
+| `post` | `story` (required) | The matching story page |
+
+`publication` must be the `id` of an entry in `content/publications.json`. `story` must be the name of a file in `content/geschichten/`, without `.md`.
+
+```json
+{
+  "id": "lesung-leipzig",
+  "kind": "event",
+  "date": "2026-11-28",
+  "title": "Reading and talk: Unter Freundinnen",
+  "text": "I read from the book and talk about the sources behind it.",
+  "location": "Buchhandlung am Platz, Leipzig, 7 pm"
+}
+```
+
+```json
+{
+  "id": "post-damenklubs",
+  "kind": "post",
+  "date": "2026-10-02",
+  "title": "Die Damenklubs der Weimarer Republik",
+  "text": "A new story in Queere Geschichte(n).",
+  "story": "damenklubs-der-weimarer-republik"
+}
+```
+
+News is sorted by `date`, newest first, so the position in the file does not matter.
+
+## Add a story
+
+Create a Markdown file in `content/geschichten/`. The file name becomes the address, so `die-freundin.md` is published at `/queere-geschichten/die-freundin`. Use lowercase letters, digits, and hyphens.
+
+```md
+---
+title: Die Freundin, a magazine and its readers
+place: Berlin
+era: 1924–1933
+date: 2026-05-10
+teaser: One or two sentences shown in the story list.
+---
+
+The story text starts here. Use ## for section headings.
+```
+
+The list shows the reading time, which the site works out from the length of the text. To announce a story in News, add a `post` item that points to its file name.
+
+If a value contains a colon followed by a space, put the whole value in quotes. YAML reads the part after the colon as something else otherwise.
+
+## When the build fails
+
+A content mistake stops `npm run build` with a message that names the file. Fix the file and run the command again.
+
+Example: a news item whose `story` matches no file.
+
+```
+[ERROR] Error: content/news.json: "post-damenklubs" references a missing story "gibt-es-nicht"
+```
+
+Read it from left to right. `content/news.json` is the file, `post-damenklubs` is the `id` of the news item, and `story` is the field. Here, the file `content/geschichten/gibt-es-nicht.md` does not exist. Correct the spelling or add the story.
+
+Other mistakes produce a longer message that starts with the collection and the entry, such as `geschichten → damenklubs-der-weimarer-republik data does not match collection schema`. The next lines name the field and say what is wrong, for example a missing `date` or an unknown `kind`. A bad `profile.json` reports `content/profile.json is invalid` and the path of the field, such as `contact.email`.
