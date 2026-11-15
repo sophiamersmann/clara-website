@@ -1,0 +1,43 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadStories, readingMinutes } from "../../lib/geschichten";
+import { formatDate } from "../../lib/news";
+
+const stories = await loadStories();
+---
+
+<Base title="Queere Geschichte(n)" description="Short pieces about people, places and documents from the queer past.">
+  <header class="intro">
+    <h1 class="page-title">Queere Geschichte(n)</h1>
+    <p>Short pieces about people, places and documents from the queer past, written for anyone curious.</p>
+  </header>
+  <ul class="stories">
+    {stories.map((story) => (
+      <li class="story">
+        <p class="meta">{story.data.place} · {story.data.era}</p>
+        <h2><a href={`/queere-geschichten/${story.id}`}>{story.data.title}</a></h2>
+        <p class="teaser">{story.data.teaser}</p>
+        <p class="foot">{formatDate(story.data.date)} · {readingMinutes(story.body ?? "")} min read</p>
+      </li>
+    ))}
+  </ul>
+</Base>
+
+<style>
+  .intro { display: flex; flex-direction: column; gap: 12px; }
+  .intro p { color: #44444f; max-width: 60ch; }
+  .story { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-block: 22px; }
+  .meta { font-size: 13px; font-weight: 500; color: var(--accent); }
+  .story h2 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    text-transform: none;
+    color: var(--ink);
+  }
+  .story h2 a { text-decoration: none; }
+  .story h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .teaser { color: #44444f; }
+  .foot { font-size: 13px; color: var(--muted); }
+</style>
