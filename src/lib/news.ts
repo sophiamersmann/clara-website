@@ -49,3 +49,14 @@ const dateFormat = new Intl.DateTimeFormat("en-GB", {
 });
 
 export const formatDate = (date: Date) => dateFormat.format(date);
+
+export function groupByYear(items: NewsItem[]): { year: number; items: NewsItem[] }[] {
+  const groups: { year: number; items: NewsItem[] }[] = [];
+  for (const item of items) {
+    const year = item.data.date.getUTCFullYear();
+    const last = groups.at(-1);
+    if (last?.year === year) last.items.push(item);
+    else groups.push({ year, items: [item] });
+  }
+  return groups;
+}

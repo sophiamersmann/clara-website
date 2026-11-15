@@ -12,7 +12,7 @@ const { items } = Astro.props;
   {items.map((item) => {
     const href = newsLink(item);
     return (
-      <li class="news-item" data-kind={item.data.kind}>
+      <li class="news-item">
         <time datetime={item.data.date.toISOString().slice(0, 10)}>{formatDate(item.data.date)}</time>
         <div class="news-body">
           <span class="tag">{NEWS_KINDS[item.data.kind].label}</span>
@@ -34,7 +34,6 @@ const { items } = Astro.props;
     padding-block: 18px;
     border-top: 1px solid var(--line);
   }
-  .news-item[hidden] { display: none; }
   time {
     font-size: 14px;
     color: var(--muted);
