@@ -1,12 +1,13 @@
 @import "@fontsource-variable/inter";
 
 :root {
-  --bg: #ffffff;
-  --ink: #1a1a22;
-  --muted: #6a6a78;
-  --line: #e7e6ee;
-  --accent: #4535c6;
-  --tint: #f1effc;
+  --bg: #f9e9ef;
+  --ink: #231a1f;
+  --muted: #715e67;
+  --line: #e9cfda;
+  --accent: #9c3159;
+  --tint: #f2d6e1;
+  --label: #9c3159;
   --sans: "Inter Variable", system-ui, sans-serif;
 }
 
@@ -25,7 +26,7 @@ body {
 h1, h2, h3, p, dl, dd, ul, ol { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3 { text-wrap: balance; }
-h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--label); }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
