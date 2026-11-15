@@ -14,8 +14,12 @@ export async function loadNews(): Promise<NewsItem[]> {
   const items = await getCollection("news");
   for (const item of items) {
     // Astro only logs a dangling reference, so a missing target would not fail the build.
-    if (item.data.kind === "publication" && !(await getEntry(item.data.publication))) {
-      throw new Error(`content/news.json: "${item.id}" references a missing publication "${item.data.publication.id}"`);
+    const { data } = item;
+    if (data.kind === "publication" && !(await getEntry(data.publication))) {
+      throw new Error(`content/news.json: "${item.id}" references a missing publication "${data.publication.id}"`);
+    }
+    if (data.kind === "post" && !(await getEntry(data.story))) {
+      throw new Error(`content/news.json: "${item.id}" references a missing story "${data.story.id}"`);
     }
   }
   return items.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
@@ -24,7 +28,7 @@ export async function loadNews(): Promise<NewsItem[]> {
 export function newsLink({ data }: NewsItem): string | undefined {
   switch (data.kind) {
     case "post":
-      return `/queere-geschichten/${data.story}`;
+      return `/queere-geschichten/${data.story.id}`;
     case "publication":
       return `/publications#${data.publication.id}`;
     case "event":
