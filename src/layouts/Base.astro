@@ -49,7 +49,11 @@ const institution = profile.contact.address[0];
       <main class="main">
         <slot />
       </main>
-      <footer class="foot">© {new Date().getFullYear()} {profile.name}</footer>
+      <footer class="foot">
+        <span>© {new Date().getFullYear()} {profile.name}</span>
+        <a href="/legal-notice">Legal notice</a>
+        <a href="/privacy">Privacy</a>
+      </footer>
     </div>
   </body>
 </html>

@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import { Content } from "../../content/legal-notice.md";
+import { profile } from "../lib/profile";
+
+const { name, contact } = profile;
+---
+
+<Base title="Legal notice">
+  <h1 class="page-title">Legal notice</h1>
+  <div class="prose">
+    <p>Information according to § 5 DDG</p>
+    <p>
+      {name}<br />
+      {contact.address.map((line, i) => <>{i > 0 && <br />}{line}</>)}
+    </p>
+    <p>Email: <a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+    <Content />
+  </div>
+</Base>
