@@ -1,0 +1,243 @@
+settings:
+  commit:
+    identity: user
+
+content:
+  - name: profile
+    label: Profile
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: role
+        label: Role
+        type: string
+        required: true
+        description: Shown under the name at the top of every page.
+      - name: lede
+        label: Opening sentence
+        type: text
+        required: true
+        description: Shown large at the top of the About page.
+      - name: about
+        label: About paragraphs
+        type: text
+        list: true
+        required: true
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - name: email
+            label: Email
+            type: string
+            required: true
+          - name: mastodon
+            label: Mastodon profile
+            type: string
+            description: Optional. The full link, starting with https://
+          - name: address
+            label: Address
+            type: string
+            list: true
+            required: true
+            description: One line per entry. Shown on the About page and in the legal notice.
+
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Short name
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: Use lowercase letters, digits and hyphens, for example talk-hamburg-2026.
+        description: Unique and never shown on the site.
+      - name: kind
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - name: event
+              label: Event
+            - name: interview
+              label: Interview
+            - name: publication
+              label: New publication
+            - name: post
+              label: New post
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+        required: true
+      - name: location
+        label: Location
+        type: string
+        description: Events only, and required for them.
+      - name: url
+        label: Link
+        type: string
+        description: Events and interviews only. Optional, the full link starting with https://
+      - name: publication
+        label: Publication
+        type: string
+        description: New publication only. The short name of the publication, as listed under Publications.
+      - name: story
+        label: Story
+        type: string
+        description: New post only. The file name of the story, without .md.
+
+  - name: publications
+    label: Publications
+    type: file
+    path: content/publications.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Short name
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: Use lowercase letters, digits and hyphens, for example feinbergs-femmes.
+        description: Unique and never shown on the site. News items use it to link here.
+      - name: kind
+        label: Kind
+        type: select
+        required: true
+        options:
+          values:
+            - name: book
+              label: Book or edited volume
+            - name: article
+              label: Article or chapter
+            - name: review
+              label: Review or report
+            - name: general
+              label: For a general audience
+      - name: status
+        label: Status
+        type: select
+        default: published
+        options:
+          values:
+            - name: published
+              label: Published
+            - name: in press
+              label: In press
+            - name: under review
+              label: Under review
+            - name: submitted
+              label: Submitted
+      - name: year
+        label: Year
+        type: number
+        description: Required once published. Optional otherwise.
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: venue
+        label: Where it appeared
+        type: string
+        required: true
+        description: Journal, book or publisher, with pages if relevant.
+      - name: url
+        label: Link
+        type: string
+        description: Optional. The full link starting with https://
+
+  - name: geschichten
+    label: Queere Geschichte(n)
+    type: collection
+    path: content/geschichten
+    format: yaml-frontmatter
+    filename:
+      template: "{primary}.md"
+      field: create
+    view:
+      fields: [title, place, date]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: place
+        label: Place
+        type: string
+        required: true
+      - name: era
+        label: Period
+        type: string
+        required: true
+        description: For example 1920s or 1924–1933.
+      - name: date
+        label: Date published
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: teaser
+        label: Teaser
+        type: text
+        required: true
+        description: One or two sentences shown on the list page.
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+          media: false
+
+  - name: legal-notice
+    label: Legal notice
+    type: file
+    path: content/legal-notice.md
+    format: yaml-frontmatter
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+        description: Name, address and email are added above this text from the profile.
+        options:
+          format: markdown
+          media: false
+
+  - name: privacy
+    label: Privacy
+    type: file
+    path: content/privacy.md
+    format: yaml-frontmatter
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+          media: false

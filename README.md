@@ -22,6 +22,21 @@ npm run preview
 
 `npm run build` writes the site to `dist/` and checks every content file. `npm run check` checks types and templates without building.
 
+## Edit content in the browser
+
+The content files can be edited through forms in [Pages CMS](https://pagescms.org), configured in `.pages.yml`. Saving a form commits the change to the GitHub repository. Once the repository is connected to a host such as Vercel, each commit rebuilds the site.
+
+To set it up:
+
+1. Push this repository to GitHub. A private repository works.
+2. Sign in at Pages CMS with GitHub and install its GitHub app on the repository.
+3. Open the repository in Pages CMS. Profile, News, Publications, Queere Geschichte(n), Legal notice and Privacy appear in the menu.
+4. To let someone edit who has no GitHub account, invite them by email under the repository's collaborators in Pages CMS.
+
+The forms show every news field for every kind, so each field says which kinds use it. If a saved change breaks a rule below, the build fails and the previous version of the site stays online.
+
+When you add a field to a content file, add it to `.pages.yml` too. Pages CMS rewrites a file from the fields it knows, so a field missing there is removed on the next save.
+
 ## Where content lives
 
 | File | What it holds |

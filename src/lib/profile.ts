@@ -1,4 +1,5 @@
 import { z } from "astro/zod";
+import { blankAsMissing } from "./schema";
 import raw from "../../content/profile.json";
 
 const schema = z.object({
@@ -8,7 +9,7 @@ const schema = z.object({
   about: z.array(z.string()).min(1),
   contact: z.object({
     email: z.email(),
-    mastodon: z.url().optional(),
+    mastodon: blankAsMissing(z.url().optional()),
     address: z.array(z.string()).min(1),
   }),
 });

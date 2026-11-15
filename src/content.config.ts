@@ -1,16 +1,17 @@
 import { defineCollection, reference } from "astro:content";
 import { file, glob } from "astro/loaders";
 import { z } from "astro/zod";
+import { blankAsMissing } from "./lib/schema";
 
 const publications = defineCollection({
   loader: file("content/publications.json"),
   schema: z.object({
     kind: z.enum(["book", "article", "review", "general"]),
-    status: z.enum(["published", "in press", "under review", "submitted"]).default("published"),
-    year: z.number().int().optional(),
+    status: blankAsMissing(z.enum(["published", "in press", "under review", "submitted"]).default("published")),
+    year: blankAsMissing(z.number().int().optional()),
     title: z.string(),
     venue: z.string(),
-    url: z.url().optional(),
+    url: blankAsMissing(z.url().optional()),
   }).refine((p) => p.status !== "published" || p.year !== undefined, { message: "a published entry needs a year", path: ["year"] }),
 });
 
@@ -37,13 +38,13 @@ const news = defineCollection({
     z.object({
       ...newsBase,
       kind: z.literal("event"),
-      location: z.string(),
-      url: z.url().optional(),
+      location: z.string().min(1),
+      url: blankAsMissing(z.url().optional()),
     }),
     z.object({
       ...newsBase,
       kind: z.literal("interview"),
-      url: z.url().optional(),
+      url: blankAsMissing(z.url().optional()),
     }),
     z.object({
       ...newsBase,
