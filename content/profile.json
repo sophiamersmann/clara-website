@@ -1,0 +1,13 @@
+{
+  "name": "Clara Beispiel",
+  "role": "Historian of queer history",
+  "about": [
+    "I am a historian working on queer lives in Germany between the 1920s and the 1990s. My research draws on police files, letters and magazines.",
+    "My first book looks at how lesbian women met and organised in Berlin before 1933. I write about the same sources for a wider audience in the section Queere Geschichte(n)."
+  ],
+  "contact": {
+    "email": "clara@beispiel.de",
+    "mastodon": "https://example.social/@clara",
+    "address": ["Institut für Geschichte", "Musterstraße 1", "10115 Berlin"]
+  }
+}

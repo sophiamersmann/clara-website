@@ -1,0 +1,42 @@
+[
+  {
+    "id": "lesung-leipzig",
+    "kind": "event",
+    "date": "2026-11-28",
+    "title": "Reading and talk: Unter Freundinnen",
+    "text": "I read from the book and talk about the sources behind it. Free entry.",
+    "location": "Buchhandlung am Platz, Leipzig, 7 pm"
+  },
+  {
+    "id": "radiointerview",
+    "kind": "interview",
+    "date": "2026-11-04",
+    "title": "Radio interview on queer personal records",
+    "text": "A conversation about police files as a source and about who gets a voice in them.",
+    "url": "https://example.com/radio"
+  },
+  {
+    "id": "briefe-erschienen",
+    "kind": "publication",
+    "date": "2026-10-15",
+    "title": "Briefe ohne Absender",
+    "text": "My article in the Zeitschrift für Geschlechtergeschichte is out.",
+    "publication": "briefe-ohne-absender"
+  },
+  {
+    "id": "post-damenklubs",
+    "kind": "post",
+    "date": "2026-10-02",
+    "title": "Die Damenklubs der Weimarer Republik",
+    "text": "A new story in Queere Geschichte(n).",
+    "story": "damenklubs-der-weimarer-republik"
+  },
+  {
+    "id": "historikertag",
+    "kind": "event",
+    "date": "2026-09-18",
+    "title": "Talk at the Historikertag",
+    "text": "Panel \"Intime Archive\", section 14.",
+    "location": "Historikertag, Hall 3"
+  }
+]

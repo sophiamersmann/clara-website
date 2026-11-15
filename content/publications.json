@@ -1,0 +1,45 @@
+[
+  {
+    "id": "unter-freundinnen",
+    "kind": "monograph",
+    "year": 2025,
+    "title": "Unter Freundinnen. Lesbische Geselligkeit in Berlin 1919–1933",
+    "venue": "Berlin: Musterverlag, 384 S."
+  },
+  {
+    "id": "briefe-ohne-absender",
+    "kind": "article",
+    "year": 2026,
+    "title": "Briefe ohne Absender. Selbstzeugnisse queerer Frauen in Polizeiakten der 1920er Jahre",
+    "venue": "Zeitschrift für Geschlechtergeschichte 14 (2026), S. 45–71"
+  },
+  {
+    "id": "lesen-als-treffpunkt",
+    "kind": "article",
+    "year": 2024,
+    "title": "Lesen als Treffpunkt. Die Leserinnenbriefe der „Freundin“",
+    "venue": "In: M. Muster (Hg.), Medien der Minderheiten, Köln 2024, S. 113–138"
+  },
+  {
+    "id": "nach-1945",
+    "kind": "article",
+    "year": 2022,
+    "title": "Nach 1945. Kontinuitäten der Verfolgung unter § 175 in Westdeutschland",
+    "venue": "Jahrbuch Sexualitäten 7 (2022), S. 9–34"
+  },
+  {
+    "id": "polizeiakten-essay",
+    "kind": "general",
+    "year": 2025,
+    "title": "Was Polizeiakten über queeres Leben verraten",
+    "venue": "Essay, Wochenzeitung, 12 June 2025",
+    "url": "https://example.com/essay"
+  },
+  {
+    "id": "stadtspaziergang-schoeneberg",
+    "kind": "general",
+    "year": 2023,
+    "title": "Ein Stadtspaziergang durch das queere Schöneberg",
+    "venue": "Booklet for the exhibition, Bezirksmuseum, 2023"
+  }
+]

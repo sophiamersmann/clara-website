@@ -1,13 +1,17 @@
 ---
+import { loadNews } from "../lib/news";
+import { profile } from "../lib/profile";
+
+await loadNews();
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>Clara</title>
+    <title>{profile.name}</title>
   </head>
   <body>
-    <h1>Clara</h1>
+    <h1>{profile.name}</h1>
   </body>
 </html>
