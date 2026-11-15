@@ -18,7 +18,6 @@ const nav = [
 
 const path = Astro.url.pathname;
 const fullTitle = title ? `${title} · ${profile.name}` : profile.name;
-const institution = profile.contact.address[0];
 ---
 
 <!doctype html>
@@ -31,7 +30,7 @@ const institution = profile.contact.address[0];
   </head>
   <body>
     <div class="site">
-      <header class="side">
+      <header class="masthead">
         <div class="id">
           <a class="name" href="/">{profile.name}</a>
           <span class="role">{profile.role}</span>
@@ -41,16 +40,13 @@ const institution = profile.contact.address[0];
             <a href={item.href} aria-current={item.current(path) ? "page" : undefined}>{item.label}</a>
           ))}
         </nav>
-        <div class="side-contact">
-          <a href={`mailto:${profile.contact.email}`}>{profile.contact.email}</a><br />
-          {institution}
-        </div>
       </header>
       <main class="main">
         <slot />
       </main>
       <footer class="foot">
         <span>© {new Date().getFullYear()} {profile.name}</span>
+        <a href={`mailto:${profile.contact.email}`}>{profile.contact.email}</a>
         <a href="/legal-notice">Legal notice</a>
         <a href="/privacy">Privacy</a>
       </footer>
