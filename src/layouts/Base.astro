@@ -1,0 +1,55 @@
+---
+import "../styles/global.css";
+import { profile } from "../lib/profile";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+
+const nav = [
+  { label: "About", href: "/", current: (path: string) => path === "/" },
+  { label: "Publications", href: "/publications", current: (path: string) => path.startsWith("/publications") },
+  { label: "Queere Geschichte(n)", href: "/queere-geschichten", current: (path: string) => path.startsWith("/queere-geschichten") },
+  { label: "News", href: "/news", current: (path: string) => path.startsWith("/news") },
+];
+
+const path = Astro.url.pathname;
+const fullTitle = title ? `${title} · ${profile.name}` : profile.name;
+const institution = profile.contact.address[0];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    {description && <meta name="description" content={description} />}
+  </head>
+  <body>
+    <div class="site">
+      <header class="side">
+        <div class="id">
+          <a class="name" href="/">{profile.name}</a>
+          <span class="role">{profile.role}</span>
+        </div>
+        <nav class="nav" aria-label="Main">
+          {nav.map((item) => (
+            <a href={item.href} aria-current={item.current(path) ? "page" : undefined}>{item.label}</a>
+          ))}
+        </nav>
+        <div class="side-contact">
+          <a href={`mailto:${profile.contact.email}`}>{profile.contact.email}</a><br />
+          {institution}
+        </div>
+      </header>
+      <main class="main">
+        <slot />
+      </main>
+      <footer class="foot">© {new Date().getFullYear()} {profile.name}</footer>
+    </div>
+  </body>
+</html>
