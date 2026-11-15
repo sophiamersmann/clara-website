@@ -108,3 +108,10 @@ a { color: inherit; }
   .side-contact { display: none; }
   .foot { grid-column: 1; }
 }
+
+.page-title {
+  font-size: clamp(28px, 4vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}

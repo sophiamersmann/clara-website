@@ -1,0 +1,51 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { groupPublications } from "../lib/publications";
+
+const groups = groupPublications(await getCollection("publications"));
+---
+
+<Base title="Publications">
+  <h1 class="page-title">Publications</h1>
+  {groups.map((group) => (
+    <section class="group">
+      <h2>{group.heading}</h2>
+      <ol class="pubs">
+        {group.items.map((pub) => (
+          <li class="pub" id={pub.id}>
+            <span class="year">{pub.data.year}</span>
+            <div class="body">
+              <p class="title">
+                {pub.data.url ? <a href={pub.data.url} rel="noopener">{pub.data.title}</a> : pub.data.title}
+              </p>
+              <p class="venue">{pub.data.venue}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .group { display: flex; flex-direction: column; gap: 12px; }
+  .pub {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    gap: 16px;
+    padding-block: 16px;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }
+  .pub:target { background: var(--tint); }
+  .year { font-size: 14px; color: var(--muted); padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .title { font-size: 18px; line-height: 1.45; }
+  .title a { text-underline-offset: 3px; }
+  .venue { font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 760px) {
+    .pub { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>
