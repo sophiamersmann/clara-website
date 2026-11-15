@@ -28,3 +28,6 @@ plans/
 
 # vercel
 .vercel/
+
+# personal documents
+*.pages

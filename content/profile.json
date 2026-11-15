@@ -1,14 +1,14 @@
 {
-  "name": "Clara Beispiel",
-  "role": "Historian of queer history",
-  "lede": "I study queer lives in twentieth-century Germany: friendships, meeting places, magazines, and the traces persecution left in the files.",
+  "name": "Clara Rosa Schwarz",
+  "role": "Sociologist, queer studies",
+  "lede": "I research queer friendship, kinship and memory: how people care for each other outside the couple and the family.",
   "about": [
-    "I am a historian working on queer lives in Germany between the 1920s and the 1990s. My research draws on police files, letters and magazines.",
-    "My first book looks at how lesbian women met and organised in Berlin before 1933. I write about the same sources for a wider audience in the section Queere Geschichte(n)."
+    "I am a sociologist based in Frankfurt. In my PhD at the University of Freiburg I studied how queer people in Germany and the UK kept up their friendships during the Covid-19 pandemic, and how pandemic policies treated relationships outside the couple and the family. I passed my viva in July 2026. The thesis, Queering the New Normal, is under review as a book with Springer VS.",
+    "Together with J. Schmidt I edited Queere Geschichte(n) (transcript, 2025), a volume on memory and activism following Leslie Feinberg's Stone Butch Blues. I have taught queer theory, gender studies and social work research at the University of Hamburg and at Frankfurt University of Applied Sciences.",
+    "I studied sociology and English in Frankfurt and gender studies at the London School of Economics. I now work as a project coordinator at the Frankfurt School of Finance and Management."
   ],
   "contact": {
-    "email": "clara@beispiel.de",
-    "mastodon": "https://example.social/@clara",
-    "address": ["Institut für Geschichte", "Musterstraße 1", "10115 Berlin"]
+    "email": "clararosaschwarz@gmail.com",
+    "address": ["Frankfurt, Germany"]
   }
 }

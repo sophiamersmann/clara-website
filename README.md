@@ -37,7 +37,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Edit the profile
 
-`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, and the first line also shows in the sidebar.
+`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, shown on the About page and in the legal notice.
 
 ```json
 {
@@ -55,7 +55,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Add a publication
 
-Add an object to the list in `content/publications.json`. `kind` is `monograph`, `article`, or `general`. `url` is optional and turns the title into a link.
+Add an object to the list in `content/publications.json`. `kind` is `book`, `article`, `review`, or `general`. `url` is optional and turns the title into a link. `status` is optional: leave it out for published work, or set it to `in press`, `under review`, or `submitted`. Published work needs a `year`; for the others it is optional.
 
 ```json
 {
@@ -68,7 +68,7 @@ Add an object to the list in `content/publications.json`. `kind` is `monograph`,
 }
 ```
 
-The page groups entries by `kind` and sorts each group by `year`, newest first.
+The page groups entries by `kind`. Within a group, unpublished work comes first, then the rest by `year`, newest first.
 
 ## Add a news item
 

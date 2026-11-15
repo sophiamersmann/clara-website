@@ -1,42 +1,57 @@
 [
   {
-    "id": "lesung-leipzig",
+    "id": "haus-am-dom-2027",
     "kind": "event",
-    "date": "2026-11-28",
-    "title": "Reading and talk: Unter Freundinnen",
-    "text": "I read from the book and talk about the sources behind it. Free entry.",
-    "location": "Buchhandlung am Platz, Leipzig, 7 pm"
+    "date": "2027-02-12",
+    "title": "Public lecture: Friendship and Love in Patriarchy",
+    "text": "An invited public lecture.",
+    "location": "Haus am Dom"
   },
   {
-    "id": "radiointerview",
+    "id": "cornelia-goethe-2026",
+    "kind": "event",
+    "date": "2026-10-27",
+    "title": "Stone Butch Blues: Queeres Erinnern zwischen Aktivismus, Übersetzung und Archiv",
+    "text": "Invited talk in the Cornelia Goethe Centre lecture series.",
+    "location": "Goethe University Frankfurt"
+  },
+  {
+    "id": "queering-barbie-2025",
+    "kind": "event",
+    "date": "2025-06-20",
+    "title": "Frau, Femme, Trans? Barbies artifizieller Körper und Femininität",
+    "text": "Talk at the conference Plastik von Gewicht. Queering Barbie.",
+    "location": "University of Hamburg"
+  },
+  {
+    "id": "edinburgh-2025",
+    "kind": "event",
+    "date": "2025-04-01",
+    "title": "Doing Friendship in Times of Crisis: Lockdown and the Digital",
+    "text": "Talk at the conference Friendship: Continuities and Social Change.",
+    "location": "University of Edinburgh"
+  },
+  {
+    "id": "bundesverband-trans-2024",
+    "kind": "event",
+    "date": "2024-11-02",
+    "title": "Feinbergs Femmes: Wie Femmes in Stone Butch Blues füreinander und andere sorgen",
+    "text": "Talk at the Fachtag of the Bundesverband Trans*.",
+    "location": "Fachtag Bundesverband Trans*"
+  },
+  {
+    "id": "wdr-cosmo-2023",
     "kind": "interview",
-    "date": "2026-11-04",
-    "title": "Radio interview on queer personal records",
-    "text": "A conversation about police files as a source and about who gets a voice in them.",
-    "url": "https://example.com/radio"
+    "date": "2023-07-28",
+    "title": "WDR Cosmo on the International Day of Friendship",
+    "text": "A radio contribution on friendship."
   },
   {
-    "id": "briefe-erschienen",
-    "kind": "publication",
-    "date": "2026-10-15",
-    "title": "Briefe ohne Absender",
-    "text": "My article in the Zeitschrift für Geschlechtergeschichte is out.",
-    "publication": "briefe-ohne-absender"
-  },
-  {
-    "id": "post-damenklubs",
-    "kind": "post",
-    "date": "2026-10-02",
-    "title": "Die Damenklubs der Weimarer Republik",
-    "text": "A new story in Queere Geschichte(n).",
-    "story": "damenklubs-der-weimarer-republik"
-  },
-  {
-    "id": "historikertag",
-    "kind": "event",
-    "date": "2026-09-18",
-    "title": "Talk at the Historikertag",
-    "text": "Panel \"Intime Archive\", section 14.",
-    "location": "Historikertag, Hall 3"
+    "id": "radio-corax-2022",
+    "kind": "interview",
+    "date": "2022-03-08",
+    "title": "Radio Corax: Freundschaft in queeren Erfahrungswelten",
+    "text": "A radio conversation about friendship in queer lives.",
+    "url": "https://radiocorax.de/freundschaft-in-queeren-erfahrungswelten/"
   }
 ]

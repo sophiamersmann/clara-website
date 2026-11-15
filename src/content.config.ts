@@ -5,12 +5,13 @@ import { z } from "astro/zod";
 const publications = defineCollection({
   loader: file("content/publications.json"),
   schema: z.object({
-    kind: z.enum(["monograph", "article", "general"]),
-    year: z.number().int(),
+    kind: z.enum(["book", "article", "review", "general"]),
+    status: z.enum(["published", "in press", "under review", "submitted"]).default("published"),
+    year: z.number().int().optional(),
     title: z.string(),
     venue: z.string(),
     url: z.url().optional(),
-  }),
+  }).refine((p) => p.status !== "published" || p.year !== undefined, { message: "a published entry needs a year", path: ["year"] }),
 });
 
 const geschichten = defineCollection({

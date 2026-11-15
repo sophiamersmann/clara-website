@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
-import { groupPublications } from "../lib/publications";
+import { PUBLICATION_STATUSES, groupPublications } from "../lib/publications";
 
 const groups = groupPublications(await getCollection("publications"));
 ---
@@ -20,6 +20,7 @@ const groups = groupPublications(await getCollection("publications"));
                 {pub.data.url ? <a href={pub.data.url} rel="noopener">{pub.data.title}</a> : pub.data.title}
               </p>
               <p class="venue">{pub.data.venue}</p>
+              {pub.data.status !== "published" && <span class="status">{PUBLICATION_STATUSES[pub.data.status].label}</span>}
             </div>
           </li>
         ))}
@@ -40,6 +41,7 @@ const groups = groupPublications(await getCollection("publications"));
   }
   .pub:target { background: var(--tint); }
   .year { font-size: 14px; color: var(--muted); padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .status { align-self: flex-start; font-size: 12px; font-weight: 500; color: var(--accent); background: var(--tint); border-radius: 4px; padding: 1px 8px; }
   .body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .title { font-size: 18px; line-height: 1.45; }
   .title a { text-underline-offset: 3px; }
