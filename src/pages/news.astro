@@ -1,0 +1,71 @@
+---
+import Base from "../layouts/Base.astro";
+import NewsList from "../components/NewsList.astro";
+import { NEWS_KINDS, loadNews } from "../lib/news";
+
+const items = await loadNews();
+const filters = [{ id: "all", label: "All" }, ...Object.entries(NEWS_KINDS).map(([id, { label }]) => ({ id, label }))];
+---
+
+<Base title="News" description="News, events, interviews and new publications.">
+  <h1 class="page-title">News</h1>
+  <div class="chips" role="group" aria-label="Filter news" hidden>
+    {filters.map((filter) => (
+      <button type="button" class="chip" data-filter={filter.id} aria-pressed="false">{filter.label}</button>
+    ))}
+  </div>
+  <div class="list">
+    <NewsList items={items} />
+    <p class="empty" hidden>Nothing here yet.</p>
+  </div>
+</Base>
+
+<style>
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips[hidden], .empty[hidden] { display: none; }
+  .chip {
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--ink);
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 12px;
+    cursor: pointer;
+  }
+  .chip:hover { border-color: var(--muted); }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .empty { color: var(--muted); padding-block: 18px; border-top: 1px solid var(--line); }
+</style>
+
+<script>
+  const group = document.querySelector<HTMLElement>(".chips")!;
+  const chips = [...group.querySelectorAll<HTMLButtonElement>(".chip")];
+  const items = [...document.querySelectorAll<HTMLElement>(".news-item")];
+  const empty = document.querySelector<HTMLElement>(".empty")!;
+  const filterIds = new Set(chips.map((chip) => chip.dataset.filter));
+
+  function apply(id: string) {
+    const active = filterIds.has(id) ? id : "all";
+    for (const chip of chips) chip.setAttribute("aria-pressed", String(chip.dataset.filter === active));
+    let shown = 0;
+    for (const item of items) {
+      item.hidden = active !== "all" && item.dataset.kind !== active;
+      if (!item.hidden) shown++;
+    }
+    empty.hidden = shown > 0;
+  }
+
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      const id = chip.dataset.filter!;
+      history.replaceState(null, "", id === "all" ? location.pathname : `#${id}`);
+      apply(id);
+    });
+  }
+  window.addEventListener("hashchange", () => apply(location.hash.slice(1)));
+
+  group.hidden = false;
+  apply(location.hash.slice(1));
+</script>
