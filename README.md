@@ -45,10 +45,10 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 | `content/about.md` | The About text on the About page |
 | `content/publications.json` | The Publications page |
 | `content/news.json` | The News page and the latest three items on the About page |
+| `src/assets/images/` | Uploaded images. Content refers to them as `/images/<file>`; the site resizes them and converts them to AVIF and WebP when it builds. |
 | `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
 | `content/privacy.md` | Body text of the Privacy page |
 | `content/queere-geschichten.md` | Intro at the top of Queere Geschichte(n): text, cover image, link |
-| `public/images/` | Uploaded images, such as the book cover |
 
 Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses lowercase letters, digits, and hyphens.
 

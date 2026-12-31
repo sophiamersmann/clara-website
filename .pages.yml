@@ -3,7 +3,7 @@ settings:
     identity: user
 
 media:
-  input: public/images
+  input: src/assets/images
   output: /images
 
 content:

@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ResourceLink from "../../components/ResourceLink.astro";
+import Img from "../../components/Img.astro";
 import { loadStories } from "../../lib/geschichten";
 import { formatDate } from "../../lib/news";
 import { intro, IntroText } from "../../lib/geschichtenIntro";
@@ -19,7 +20,7 @@ const stories = await loadStories();
   <section class:list={["intro", { "has-cover": intro.cover }]}>
     {intro.cover && (
       <a class="cover" href={intro.link}>
-        <img src={intro.cover} alt={intro.coverAlt} width="160" />
+        <Img src={intro.cover} alt={intro.coverAlt} width={160} loading="eager" />
       </a>
     )}
     <div class="text">
@@ -37,7 +38,7 @@ const stories = await loadStories();
             <li class:list={["story", { "has-thumb": story.data.image }]}>
               {story.data.image && (
                 <a class="thumb" href={story.data.link ?? page} tabindex="-1" aria-hidden="true">
-                  <img src={story.data.image} alt="" width="320" height="180" loading="lazy" />
+                  <Img src={story.data.image} alt="" width={200} sizes="(max-width: 560px) 200px, 160px" />
                 </a>
               )}
               <div class="story-text">
@@ -59,13 +60,13 @@ const stories = await loadStories();
   .editors { font-size: 15px; line-height: 1.5; color: var(--muted); }
   .intro { display: grid; gap: 24px; }
   .intro.has-cover { grid-template-columns: 160px 1fr; align-items: start; }
-  .cover img { display: block; width: 100%; height: auto; box-shadow: 0 1px 4px rgb(0 0 0 / 0.15); }
+  .cover :global(img) { display: block; width: 100%; height: auto; box-shadow: 0 1px 4px rgb(0 0 0 / 0.15); }
   .text { display: flex; flex-direction: column; gap: 16px; }
   .resources { margin-top: 16px; padding-top: 40px; border-top: 1px solid var(--line); }
   .stories { display: flex; flex-direction: column; gap: 28px; margin-top: 8px; }
   .story { display: grid; gap: 20px; align-items: start; }
   .story.has-thumb { grid-template-columns: 160px 1fr; }
-  .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+  .thumb :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
   .story-text { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
   @media (max-width: 560px) {
     .intro.has-cover { grid-template-columns: 1fr; }

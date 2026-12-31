@@ -146,3 +146,6 @@ a { color: inherit; }
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
+
+/* Optimised images come wrapped in <picture>. Let the <img> inside lay out as if it stood alone. */
+picture { display: contents; }

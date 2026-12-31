@@ -1,0 +1,30 @@
+---
+import { Picture } from "astro:assets";
+import { resolveImage } from "../lib/images";
+
+interface Props {
+  src: string;
+  alt: string;
+  /** Rendered width in CSS pixels at the largest size. Twice and three times that are generated for sharp screens. */
+  width: number;
+  sizes?: string;
+  class?: string;
+  loading?: "lazy" | "eager";
+}
+
+// The rest carries the caller's style scope, so its CSS still reaches the <img>.
+const { src, alt, width, sizes, class: className, loading = "lazy", ...rest } = Astro.props;
+const image = resolveImage(src);
+const widths = [1, 2, 3].map((n) => n * width).filter((w) => w <= image.width);
+---
+
+<Picture
+  src={image}
+  alt={alt}
+  formats={["avif", "webp"]}
+  widths={widths.length > 0 ? widths : [image.width]}
+  sizes={sizes ?? `${width}px`}
+  class={className}
+  loading={loading}
+  {...rest}
+/>
