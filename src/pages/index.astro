@@ -11,22 +11,19 @@ const latest = (await loadNews()).slice(0, 3);
 <Base description={profile.lede}>
   <h1 class="lede">{profile.lede}</h1>
 
-  <section class="about">
+  <section class="section">
     <h2>About</h2>
-    <About />
+    <div class="prose"><About /></div>
   </section>
 
-  <section class="latest">
+  <section class="section">
     <h2>Latest</h2>
     <NewsList items={latest} />
-    <a class="more" href="/news">All news</a>
+    <a class="text-link more" href="/news">All news</a>
   </section>
 </Base>
 
 <style>
-  .about, .latest { display: flex; flex-direction: column; gap: 16px; }
-  .about :global(p) { color: #34343f; max-width: 62ch; }
-  .lede { font-size: clamp(22px, 3vw, 27px); line-height: 1.4; font-weight: 400; letter-spacing: -0.01em; }
-  .latest { gap: 12px; }
-  .more { align-self: flex-start; font-size: 15px; font-weight: 500; color: var(--accent); }
+  .lede { font-size: clamp(22px, 3vw, 27px); line-height: 1.4; font-weight: 400; letter-spacing: -0.01em; text-wrap: pretty; }
+  .more { margin-top: 12px; }
 </style>

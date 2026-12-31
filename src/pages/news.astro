@@ -8,14 +8,13 @@ const groups = groupByYear(await loadNews());
 
 <Base title="News" description="News, events, interviews and new publications.">
   <h1 class="page-title">News</h1>
-  {groups.map((group) => (
-    <section class="year">
-      <h2>{group.year}</h2>
-      <NewsList items={group.items} />
-    </section>
-  ))}
+  <div class="years">
+    {groups.map((group) => (
+      <section class="section">
+        <h2>{group.year}</h2>
+        <NewsList items={group.items} />
+      </section>
+    ))}
+  </div>
 </Base>
 
-<style>
-  .year { display: flex; flex-direction: column; gap: 12px; }
-</style>

@@ -22,14 +22,15 @@ const { Content } = await render(story);
     <div class="prose">
       <Content />
     </div>
-    {story.data.link && <ResourceLink href={story.data.link} />}
-    <a class="back" href="/queere-geschichten">← Queere Geschichte(n)</a>
+    <div class="links">
+      {story.data.link && <ResourceLink href={story.data.link} />}
+      <a class="text-link" href="/queere-geschichten">← Queere Geschichte(n)</a>
+    </div>
   </article>
 </Base>
 
 <style>
-  .article { display: flex; flex-direction: column; gap: 32px; }
-  .head { display: flex; flex-direction: column; gap: 10px; }
-  .meta { font-size: 13px; font-weight: 500; color: var(--accent); }
-  .back { align-self: flex-start; font-size: 15px; font-weight: 500; color: var(--accent); }
+  .article { display: flex; flex-direction: column; gap: 28px; }
+  .head { display: flex; flex-direction: column; gap: 8px; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
 </style>

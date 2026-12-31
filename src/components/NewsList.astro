@@ -13,13 +13,13 @@ const { items } = Astro.props;
     const href = newsLink(item);
     return (
       <li class="news-item">
-        <time datetime={item.data.date.toISOString().slice(0, 10)}>{formatDate(item.data.date)}</time>
+        <time class="meta" datetime={item.data.date.toISOString().slice(0, 10)}>{formatDate(item.data.date)}</time>
         <div class="news-body">
-          <span class="tag">{NEWS_KINDS[item.data.kind].label}</span>
-          <p class="news-title">
+          <div class="tags"><span class="tag">{NEWS_KINDS[item.data.kind].label}</span></div>
+          <p class="entry-title">
             {href ? <a href={href} rel={href.startsWith("/") ? undefined : "noopener"}>{item.data.title}</a> : item.data.title}
           </p>
-          <p class="news-text">{item.data.text}</p>
+          <p class="entry-text news-text">{item.data.text}</p>
         </div>
       </li>
     );
@@ -34,26 +34,10 @@ const { items } = Astro.props;
     padding-block: 18px;
     border-top: 1px solid var(--line);
   }
-  time {
-    font-size: 14px;
-    color: var(--muted);
-    padding-top: 2px;
-    font-variant-numeric: tabular-nums;
-  }
-  .news-body { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; min-width: 0; }
-  .tag {
-    font-size: 12px;
-    font-weight: 500;
-    line-height: 1.6;
-    color: var(--accent);
-    background: var(--tint);
-    border-radius: 4px;
-    padding: 2px 8px;
-  }
-  .news-title { font-size: 18px; font-weight: 600; line-height: 1.35; }
-  .news-title a { text-decoration: none; }
-  .news-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .news-text { color: #44444f; }
+  .news-item:last-child { padding-bottom: 0; }
+  .news-body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+  .tags { margin-bottom: 10px; }
+  .news-text { margin-top: 4px; }
 
   @media (max-width: 760px) {
     .news-item { grid-template-columns: 1fr; gap: 6px; }
