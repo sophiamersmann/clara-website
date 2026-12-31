@@ -41,7 +41,7 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 
 | File | What it holds |
 | --- | --- |
-| `content/profile.json` | Name, lede, contact details |
+| `content/profile.json` | Name, lede, photo, contact details |
 | `content/about.md` | The About text on the About page |
 | `content/publications.json` | The Publications page |
 | `content/news.json` | The News page and the latest three items on the About page |
@@ -55,7 +55,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Edit the profile
 
-`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, shown in the legal notice.
+`content/profile.json` is one object. `photo` (a path under `/images/`), `photoAlt` and `mastodon` are optional. `address` is a list of lines, shown in the legal notice.
 
 ```json
 {

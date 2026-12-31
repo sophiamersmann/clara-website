@@ -22,6 +22,14 @@ content:
         type: text
         required: true
         description: Shown large at the top of the About page.
+      - name: photo
+        label: Photo
+        type: image
+        description: Optional. Shown beside the About text. A portrait photo works best, roughly 4:5.
+      - name: photoAlt
+        label: Photo description
+        type: string
+        description: What the photo shows, read out by screen readers.
       - name: contact
         label: Contact
         type: object
