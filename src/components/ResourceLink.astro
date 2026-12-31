@@ -6,7 +6,7 @@ interface Props {
 }
 
 const { href } = Astro.props;
-const label = isYouTube(href) ? "Watch on YouTube" : linkLabel(href);
+const label = isYouTube(href) ? "YouTube" : linkLabel(href);
 ---
 
 <a class="text-link" href={href}>{label} ↗</a>
