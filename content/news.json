@@ -32,11 +32,43 @@
     "location": "Fachtag Bundesverband Trans*"
   },
   {
+    "id": "queer-second-cities-2023",
+    "kind": "event",
+    "date": "2023-08-30",
+    "title": "Bursting the Bubble: Queer Space Making in Times of Lockdown",
+    "text": "Talk at the conference Queer Second Cities.",
+    "location": "Queer Second Cities"
+  },
+  {
     "id": "wdr-cosmo-2023",
     "kind": "interview",
     "date": "2023-07-28",
     "title": "WDR Cosmo on International Friendship Day",
     "text": "Radio interview on the importance of friendship."
+  },
+  {
+    "id": "stone-butch-blues-30-2023",
+    "kind": "event",
+    "date": "2023-05-05",
+    "title": "Feinberg's Femmes. How Femmes Care in Stone Butch Blues",
+    "text": "Talk at the conference 30 Jahre Stone Butch Blues – Erinnerungen und Perspektiven.",
+    "location": "University of Hamburg"
+  },
+  {
+    "id": "lse-gender-2022",
+    "kind": "event",
+    "date": "2022-10-03",
+    "title": "I just really miss my friends: Pandemic Affects and Friendship Research",
+    "text": "Talk at the Research/er/ed Workshop of LSE Gender.",
+    "location": "London School of Economics"
+  },
+  {
+    "id": "loneliness-network-2022",
+    "kind": "event",
+    "date": "2022-04-03",
+    "title": "Queer Sociality and Friendship During the Covid-19 Pandemic",
+    "text": "Talk at the Research Forum of the Early Career Researchers in Loneliness Network.",
+    "location": "Early Career Researchers in Loneliness Network"
   },
   {
     "id": "radio-corax-2022",
@@ -45,5 +77,37 @@
     "title": "Radio Corax: Freundschaft in queeren Erfahrungswelten",
     "text": "A radio conversation about friendship in queer lives.",
     "url": "https://radiocorax.de/freundschaft-in-queeren-erfahrungswelten/"
+  },
+  {
+    "id": "durham-2021",
+    "kind": "event",
+    "date": "2021-09-24",
+    "title": "Considerations of Queer Sociality During the Covid-19 Pandemic",
+    "text": "Talk at the conference Feminisms in the Age of Covid-19 and Beyond.",
+    "location": "Durham University"
+  },
+  {
+    "id": "vienna-2021",
+    "kind": "event",
+    "date": "2021-09-20",
+    "title": "Unsichtbare Freund:innen – Queere Nähe außerhalb der Paarbeziehung",
+    "text": "Talk at the conference Ambivalente Unsichtbarkeiten.",
+    "location": "University of Vienna"
+  },
+  {
+    "id": "willst-du-mit-mir-gehen-2021",
+    "kind": "event",
+    "date": "2021-09-08",
+    "title": "Entwicklungen von queerer Freund:innenschaft in der Corona-Pandemie",
+    "text": "Talk at the conference Willst du mit mir gehen.",
+    "location": "Willst du mit mir gehen"
+  },
+  {
+    "id": "en-gender-2021",
+    "kind": "event",
+    "date": "2021-08-06",
+    "title": "Friendship as Method in Times of Covid-19",
+    "text": "Talk at the conference En-Gender 2021.",
+    "location": "En-Gender 2021"
   }
 ]
