@@ -31,10 +31,7 @@ const fullTitle = title ? `${title} · ${profile.name}` : profile.name;
   <body>
     <div class="site">
       <header class="masthead">
-        <div class="id">
-          <a class="name" href="/">{profile.name}</a>
-          <span class="role">{profile.role}</span>
-        </div>
+        <a class="name" href="/">{profile.name}</a>
         <nav class="nav" aria-label="Main">
           {nav.map((item) => (
             <a href={item.href} aria-current={item.current(path) ? "page" : undefined}>{item.label}</a>

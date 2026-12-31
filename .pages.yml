@@ -13,11 +13,6 @@ content:
         label: Name
         type: string
         required: true
-      - name: role
-        label: Role
-        type: string
-        required: true
-        description: Shown under the name at the top of every page.
       - name: lede
         label: Opening sentence
         type: text

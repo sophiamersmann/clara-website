@@ -41,7 +41,7 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 
 | File | What it holds |
 | --- | --- |
-| `content/profile.json` | Name, role, lede, about text, contact details |
+| `content/profile.json` | Name, lede, about text, contact details |
 | `content/publications.json` | The Publications page |
 | `content/news.json` | The News page and the latest three items on the About page |
 | `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
@@ -57,7 +57,6 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 ```json
 {
   "name": "Clara Beispiel",
-  "role": "Historian of queer history",
   "lede": "One or two sentences shown large at the top of the About page.",
   "about": ["First paragraph.", "Second paragraph."],
   "contact": {
