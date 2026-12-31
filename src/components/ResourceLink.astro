@@ -1,0 +1,22 @@
+---
+import { isYouTube, linkLabel } from "../lib/geschichten";
+
+interface Props {
+  href: string;
+}
+
+const { href } = Astro.props;
+const label = isYouTube(href) ? "Watch on YouTube" : linkLabel(href);
+---
+
+<a class="resource-link" href={href}>{label} ↗</a>
+
+<style>
+  .resource-link {
+    align-self: flex-start;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+</style>

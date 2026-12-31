@@ -250,6 +250,10 @@ content:
         label: Link
         type: string
         description: Optional. The full link starting with https://
+      - name: image
+        label: Image
+        type: image
+        description: Optional. Shown next to the item, for example a video's thumbnail. Clicking it opens the link.
       - name: body
         label: Text
         type: rich-text

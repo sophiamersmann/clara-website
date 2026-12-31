@@ -5,11 +5,11 @@ export async function loadStories() {
   return stories.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
-export function readingMinutes(body: string): number {
-  const words = body.split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.ceil(words / 200));
-}
-
 export function linkLabel(url: string): string {
   return new URL(url).hostname.replace(/^www\./, "");
+}
+
+export function isYouTube(url: string): boolean {
+  const host = linkLabel(url);
+  return host === "youtube.com" || host === "m.youtube.com" || host === "youtu.be";
 }

@@ -21,6 +21,7 @@ const geschichten = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     link: blankAsMissing(z.url().optional()),
+    image: blankAsMissing(z.string().optional()),
   }),
 });
 

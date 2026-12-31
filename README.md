@@ -132,6 +132,7 @@ Create a Markdown file in `content/geschichten/`. The file name becomes the addr
 title: Die Freundin, a magazine and its readers
 date: 2026-05-10
 link: https://example.org/optional-link
+image: /images/optional-image.jpg
 ---
 
 The story text starts here. Use ## for section headings.
