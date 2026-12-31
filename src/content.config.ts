@@ -6,7 +6,7 @@ import { blankAsMissing } from "./lib/schema";
 const publications = defineCollection({
   loader: file("content/publications.json"),
   schema: z.object({
-    kind: z.enum(["book", "article", "review", "general"]),
+    kind: z.enum(["monograph", "edited-volume-contributor", "edited-volume-editor", "peer-reviewed-article", "article", "blog-post"]),
     status: blankAsMissing(z.enum(["published", "in press", "under review", "submitted"]).default("published")),
     year: blankAsMissing(z.number().int().optional()),
     title: z.string(),

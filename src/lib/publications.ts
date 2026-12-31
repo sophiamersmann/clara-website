@@ -5,10 +5,12 @@ export type PublicationKind = Publication["data"]["kind"];
 export type PublicationStatus = Publication["data"]["status"];
 
 export const PUBLICATION_KINDS: Record<PublicationKind, { label: string; order: number }> = {
-  book: { label: "Book", order: 0 },
-  article: { label: "Article", order: 1 },
-  review: { label: "Review", order: 2 },
-  general: { label: "General audience", order: 3 },
+  monograph: { label: "Monograph", order: 0 },
+  "edited-volume-contributor": { label: "Edited volume: contributor", order: 1 },
+  "edited-volume-editor": { label: "Edited volume: editor", order: 2 },
+  "peer-reviewed-article": { label: "Peer-reviewed article", order: 3 },
+  article: { label: "Article", order: 4 },
+  "blog-post": { label: "Blog post", order: 5 },
 };
 
 export const PUBLICATION_STATUSES: Record<PublicationStatus, { label: string; order: number }> = {

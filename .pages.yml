@@ -136,17 +136,21 @@ content:
         label: Kind
         type: select
         required: true
-        description: Shown as a tag on the site. Edited volumes count as Book, chapters as Article, reports as Review.
+        description: Shown as a tag on the site.
         options:
           values:
-            - name: book
-              label: Book
+            - name: monograph
+              label: "Monograph"
+            - name: edited-volume-contributor
+              label: "Edited volume: contributor"
+            - name: edited-volume-editor
+              label: "Edited volume: editor"
+            - name: peer-reviewed-article
+              label: "Peer-reviewed article"
             - name: article
-              label: Article
-            - name: review
-              label: Review
-            - name: general
-              label: General audience
+              label: "Article"
+            - name: blog-post
+              label: "Blog post"
       - name: status
         label: Status
         type: select

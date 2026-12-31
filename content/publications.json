@@ -1,7 +1,7 @@
 [
   {
     "id": "queere-geschichten",
-    "kind": "book",
+    "kind": "edited-volume-editor",
     "status": "published",
     "year": 2025,
     "title": "Queere Geschichte(n). Erinnerungen und Visionen im Anschluss an Leslie Feinbergs Stone Butch Blues",
@@ -10,7 +10,7 @@
   },
   {
     "id": "work-in-progress-2024",
-    "kind": "book",
+    "kind": "edited-volume-editor",
     "status": "published",
     "year": 2025,
     "title": "WORK IN PROGRESS. WORK ON PROGRESS. Beiträge kritischer Wissenschaft. Doktorand*innen-Jahrbuch 2024 der Rosa-Luxemburg-Stiftung. Schwerpunktthema: Kämpfe um Un_Sichtbarkeit",
@@ -18,14 +18,14 @@
   },
   {
     "id": "no-friends-allowed",
-    "kind": "article",
+    "kind": "peer-reviewed-article",
     "status": "submitted",
     "title": "No Friends Allowed: Queer Friendship, Homonationalism, and Biopolitics in Covid-19 Policies in Germany and the UK",
     "venue": "Social Sciences, special issue Challenging Norms, Pluralizing Worlds: Global Dialogues on Non-Monogamous and Queer Kinships"
   },
   {
     "id": "barbies-artifizieller-koerper",
-    "kind": "article",
+    "kind": "edited-volume-contributor",
     "status": "in press",
     "year": 2027,
     "title": "Barbies artifizieller Körper – Frau, Femme, Trans. ",
@@ -34,7 +34,7 @@
   },
   {
     "id": "feinbergs-femmes",
-    "kind": "article",
+    "kind": "edited-volume-contributor",
     "status": "published",
     "year": 2025,
     "title": "Feinberg's Femmes. How Femmes Care in Stone Butch Blues",
@@ -52,7 +52,7 @@
   },
   {
     "id": "researching-friendship-in-pandemic-times",
-    "kind": "article",
+    "kind": "edited-volume-contributor",
     "status": "published",
     "year": 2022,
     "title": "Researching Friendship in Pandemic Times: Methodological Considerations",
@@ -61,7 +61,7 @@
   },
   {
     "id": "review-auf-dem-weg-zur-normalitaet",
-    "kind": "review",
+    "kind": "article",
     "status": "published",
     "year": 2026,
     "title": "Review of Julia Teschlade, Mona Motakef, Christine Wimbauer (2025): Auf dem Weg zur Normalität? LGBTQ+-Familien und ihr Kampf um Anerkennung",
@@ -70,7 +70,7 @@
   },
   {
     "id": "tagungsbericht-willst-du-mit-mir-gehen",
-    "kind": "review",
+    "kind": "blog-post",
     "status": "published",
     "year": 2021,
     "title": "Tagungsbericht: Willst du mit mir gehen? Inter*trans*nonbinary*queer perspectives on kinships and conflicts",
@@ -79,7 +79,7 @@
   },
   {
     "id": "freundinnenschaft-als-methode",
-    "kind": "general",
+    "kind": "blog-post",
     "status": "published",
     "year": 2022,
     "title": "Freund*innenschaft als Methode",
