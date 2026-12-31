@@ -1,22 +1,17 @@
 [
   {
-    "id": "queering-the-new-normal",
-    "kind": "book",
-    "status": "under review",
-    "title": "Queering the New Normal: Queer Friendship During the Covid-19 Pandemic in Germany and the UK",
-    "venue": "Monograph manuscript, Springer VS"
-  },
-  {
     "id": "queere-geschichten",
     "kind": "book",
+    "status": "published",
     "year": 2025,
     "title": "Queere Geschichte(n). Erinnerungen und Visionen im Anschluss an Leslie Feinbergs Stone Butch Blues",
-    "venue": "Edited with J. Schmidt. Bielefeld: transcript",
+    "venue": "Edited with Jara Schmidt. Bielefeld: transcript",
     "url": "https://www.transcript-verlag.de/media/pdf/22/78/b2/oa9783839473351niJheqIytpGZs.pdf"
   },
   {
     "id": "work-in-progress-2024",
     "kind": "book",
+    "status": "published",
     "year": 2025,
     "title": "WORK IN PROGRESS. WORK ON PROGRESS. Beiträge kritischer Wissenschaft. Doktorand*innen-Jahrbuch 2024 der Rosa-Luxemburg-Stiftung. Schwerpunktthema: Kämpfe um Un_Sichtbarkeit",
     "venue": "Edited with M. Hawel, S. Khorshidi, Y. Bauer, K. Gimper, J. Glöckl, A. Hasler and D. Vukadin. Hamburg: VSA"
@@ -33,12 +28,14 @@
     "kind": "article",
     "status": "in press",
     "year": 2027,
-    "title": "Barbies artifizieller Körper – Frau, Femme, Trans. Oder: Wie soll ich Barbie queer lesen, wenn sie doch schon queer ist?",
-    "venue": "In: J. Schmidt and F. Thiel (eds.), Plastik von Gewicht. Queering Barbie. Münster: edition assemblage"
+    "title": "Barbies artifizieller Körper – Frau, Femme, Trans. ",
+    "venue": "In: J. Schmidt and F. Thiel (eds.), Plastik von Gewicht. Queering Barbie. Münster: edition assemblage",
+    "url": "https://www.edition-assemblage.de/buecher/plastik-von-gewicht-queering-barbie/"
   },
   {
     "id": "feinbergs-femmes",
     "kind": "article",
+    "status": "published",
     "year": 2025,
     "title": "Feinberg's Femmes. How Femmes Care in Stone Butch Blues",
     "venue": "In: J. Schmidt and C. R. Schwarz (eds.), Queere Geschichte(n). Bielefeld: transcript, pp. 93–105",
@@ -47,14 +44,16 @@
   {
     "id": "pandemic-observations",
     "kind": "article",
+    "status": "published",
     "year": 2022,
     "title": "Pandemic Observations on Research as Impact: Insider Research and Academic Kindness",
-    "venue": "Queer Science & Technology Studies Forum 7, pp. 39–49",
+    "venue": "Queer Science & Technology Studies Forum 7",
     "url": "https://queersts.com/forum-queer-sts/queer-sts-forum-7-2022-towards-academic-kindness/pandemic-observations/"
   },
   {
     "id": "researching-friendship-in-pandemic-times",
     "kind": "article",
+    "status": "published",
     "year": 2022,
     "title": "Researching Friendship in Pandemic Times: Methodological Considerations",
     "venue": "In: J. A. Albrecht et al. (eds.), En-Gender 2021. Interdisciplinary Explorations of Gender Studies. Heidelberg: En-Gender, pp. 116–128",
@@ -63,6 +62,7 @@
   {
     "id": "review-auf-dem-weg-zur-normalitaet",
     "kind": "review",
+    "status": "published",
     "year": 2026,
     "title": "Review of Julia Teschlade, Mona Motakef, Christine Wimbauer (2025): Auf dem Weg zur Normalität? LGBTQ+-Familien und ihr Kampf um Anerkennung",
     "venue": "GENDER. Zeitschrift für Geschlecht, Kultur und Gesellschaft 26 (3)",
@@ -71,6 +71,7 @@
   {
     "id": "tagungsbericht-willst-du-mit-mir-gehen",
     "kind": "review",
+    "status": "published",
     "year": 2021,
     "title": "Tagungsbericht: Willst du mit mir gehen? Inter*trans*nonbinary*queer perspectives on kinships and conflicts",
     "venue": "With M. Damm, M. Irmey and J. Schmidt. Genderblog",
@@ -79,6 +80,7 @@
   {
     "id": "freundinnenschaft-als-methode",
     "kind": "general",
+    "status": "published",
     "year": 2022,
     "title": "Freund*innenschaft als Methode",
     "venue": "Gender Blog, 11 January 2022",
