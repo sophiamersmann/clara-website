@@ -30,7 +30,7 @@ To set it up:
 
 1. Push this repository to GitHub. A private repository works.
 2. Sign in at Pages CMS with GitHub and install its GitHub app on the repository.
-3. Open the repository in Pages CMS. Profile, News, Publications, Queere Geschichte(n), Legal notice and Privacy appear in the menu.
+3. Open the repository in Pages CMS. Profile, News, Publications, Queere Geschichte(n) and Privacy appear in the menu.
 4. To let someone edit who has no GitHub account, invite them by email under the repository's collaborators in Pages CMS.
 
 The forms show every news field for every kind, so each field says which kinds use it. If a saved change breaks a rule below, the build fails and the previous version of the site stays online.
@@ -46,7 +46,6 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 | `content/publications.json` | The Publications page |
 | `content/news.json` | The News page and the latest three items on the About page |
 | `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
-| `content/legal-notice.md` | Body text of the Legal notice page. Name and address come from `profile.json`. |
 | `content/privacy.md` | Body text of the Privacy page |
 | `content/queere-geschichten.md` | Intro at the top of Queere Geschichte(n): text, cover image, link |
 | `public/images/` | Uploaded images, such as the book cover |
@@ -55,7 +54,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Edit the profile
 
-`content/profile.json` is one object. `photo` (a path under `/images/`), `photoAlt` and `mastodon` are optional. `address` is a list of lines, shown in the legal notice.
+`content/profile.json` is one object. `photo` (a path under `/images/`), `photoAlt` and `mastodon` are optional.
 
 ```json
 {
@@ -63,8 +62,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
   "lede": "One or two sentences shown large at the top of the About page.",
   "contact": {
     "email": "clara@beispiel.de",
-    "mastodon": "https://example.social/@clara",
-    "address": ["Institut für Geschichte", "Musterstraße 1", "10115 Berlin"]
+    "mastodon": "https://example.social/@clara"
   }
 }
 ```

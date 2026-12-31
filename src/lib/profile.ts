@@ -10,7 +10,6 @@ const schema = z.object({
   contact: z.object({
     email: z.email(),
     mastodon: blankAsMissing(z.url().optional()),
-    address: z.array(z.string()).min(1),
   }),
 });
 

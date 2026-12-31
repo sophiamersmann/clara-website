@@ -42,12 +42,6 @@ content:
             label: Mastodon profile
             type: string
             description: Optional. The full link, starting with https://
-          - name: address
-            label: Address
-            type: string
-            list: true
-            required: true
-            description: One line per entry. Shown in the legal notice.
 
   - name: about
     label: About text
@@ -282,20 +276,6 @@ content:
       - name: body
         label: Text
         type: rich-text
-        options:
-          format: markdown
-          media: false
-
-  - name: legal-notice
-    label: Legal notice
-    type: file
-    path: content/legal-notice.md
-    format: yaml-frontmatter
-    fields:
-      - name: body
-        label: Text
-        type: rich-text
-        description: Name, address and email are added above this text from the profile.
         options:
           format: markdown
           media: false

@@ -4,9 +4,6 @@
   "photo": "/images/clara.jpg",
   "photoAlt": "Clara Rosa Schwarz smiling in front of a fountain in a park.",
   "contact": {
-    "email": "clararosaschwarz@gmail.com",
-    "address": [
-      "Frankfurt, Germany"
-    ]
+    "email": "clararosaschwarz@gmail.com"
   }
 }
