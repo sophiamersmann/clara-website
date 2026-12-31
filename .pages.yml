@@ -134,16 +134,17 @@ content:
         label: Kind
         type: select
         required: true
+        description: Shown as a tag on the site. Edited volumes count as Book, chapters as Article, reports as Review.
         options:
           values:
             - name: book
-              label: Book or edited volume
+              label: Book
             - name: article
-              label: Article or chapter
+              label: Article
             - name: review
-              label: Review or report
+              label: Review
             - name: general
-              label: For a general audience
+              label: General audience
       - name: status
         label: Status
         type: select
