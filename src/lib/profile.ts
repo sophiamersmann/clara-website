@@ -5,7 +5,6 @@ import raw from "../../content/profile.json";
 const schema = z.object({
   name: z.string(),
   lede: z.string(),
-  about: z.array(z.string()).min(1),
   contact: z.object({
     email: z.email(),
     mastodon: blankAsMissing(z.url().optional()),

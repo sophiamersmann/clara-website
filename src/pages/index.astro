@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import NewsList from "../components/NewsList.astro";
 import { loadNews } from "../lib/news";
 import { profile } from "../lib/profile";
+import { Content as About } from "../../content/about.md";
 
 const latest = (await loadNews()).slice(0, 3);
 const { contact } = profile;
@@ -13,7 +14,7 @@ const { contact } = profile;
 
   <section class="about">
     <h2>About</h2>
-    {profile.about.map((paragraph) => <p>{paragraph}</p>)}
+    <About />
   </section>
 
   <section class="contact">
@@ -41,7 +42,7 @@ const { contact } = profile;
 
 <style>
   .about, .contact, .latest { display: flex; flex-direction: column; gap: 16px; }
-  .about p { color: #34343f; max-width: 62ch; }
+  .about :global(p) { color: #34343f; max-width: 62ch; }
   .lede { font-size: clamp(22px, 3vw, 27px); line-height: 1.4; font-weight: 400; letter-spacing: -0.01em; }
   dl { font-size: 15px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 24px; }
   dt { color: var(--muted); }
