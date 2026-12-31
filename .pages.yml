@@ -3,8 +3,8 @@ settings:
     identity: user
 
 media:
-  input: src/assets/images
-  output: /src/assets/images
+  input: public/images
+  output: /images
 
 content:
   - name: profile

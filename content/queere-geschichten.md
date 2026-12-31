@@ -2,7 +2,7 @@
 title: Queere Geschichte(n)
 subtitle: Erinnerungen und Visionen im Anschluss an Leslie Feinbergs »Stone Butch Blues«
 editors: Edited by Jara Schmidt and Clara Rosa Schwarz
-cover: /src/assets/images/queere-geschichten-cover.jpg
+cover: /images/queere-geschichten-cover.jpg
 coverAlt: Cover of the book Queere Geschichte(n)
 link: https://www.transcript-verlag.de/detail/index/sArticle/7175?number=978-3-8394-7335-1
 linkText: Read it open access at transcript

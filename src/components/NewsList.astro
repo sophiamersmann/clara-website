@@ -1,5 +1,4 @@
 ---
-import Img from "./Img.astro";
 import { NEWS_KINDS, formatDate, isUpcoming, isoDay, newsLink, type NewsItem } from "../lib/news";
 
 interface Props {
@@ -25,7 +24,7 @@ const { items } = Astro.props;
           </p>
           <p class="entry-text news-text">{item.data.text}</p>
           {item.data.image && (
-            <Img class="news-image" src={item.data.image} alt={item.data.imageAlt ?? ""} width={300} sizes="(max-width: 360px) 100vw, 300px" />
+            <img class="news-image" src={item.data.image} alt={item.data.imageAlt ?? ""} loading="lazy" />
           )}
         </div>
       </li>

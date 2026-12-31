@@ -1,7 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import NewsList from "../components/NewsList.astro";
-import Img from "../components/Img.astro";
 import { loadNews } from "../lib/news";
 import { profile } from "../lib/profile";
 import { Content as About } from "../../content/about.md";
@@ -16,7 +15,7 @@ const latest = (await loadNews()).slice(0, 3);
     <h2>About</h2>
     <div class="prose">
       {profile.photo && (
-        <Img class="portrait" src={profile.photo} alt={profile.photoAlt ?? profile.name} width={200} loading="eager" />
+        <img class="portrait" src={profile.photo} alt={profile.photoAlt ?? profile.name} />
       )}
       <About />
     </div>
