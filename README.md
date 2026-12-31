@@ -92,7 +92,7 @@ Add an object to the list in `content/news.json`. Every item has `id`, `kind`, `
 
 | `kind` | Extra fields | Link on the page |
 | --- | --- | --- |
-| `event` | `location` (required), `url` (optional) | `url`, if given |
+| `conference`, `public-event` | `location` (required), `url` (optional) | `url`, if given |
 | `interview` | `url` (optional) | `url`, if given |
 | `publication` | `publication` (required) | The matching entry on the Publications page |
 | `post` | `story` (required) | The matching story page |
@@ -102,7 +102,7 @@ Add an object to the list in `content/news.json`. Every item has `id`, `kind`, `
 ```json
 {
   "id": "lesung-leipzig",
-  "kind": "event",
+  "kind": "public-event",
   "date": "2026-11-28",
   "title": "Reading and talk: Unter Freundinnen",
   "text": "I read from the book and talk about the sources behind it.",

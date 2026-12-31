@@ -31,15 +31,16 @@ const newsBase = {
   text: z.string(),
 };
 
+const eventFields = {
+  location: z.string().min(1),
+  url: blankAsMissing(z.url().optional()),
+};
+
 const news = defineCollection({
   loader: file("content/news.json"),
   schema: z.discriminatedUnion("kind", [
-    z.object({
-      ...newsBase,
-      kind: z.literal("event"),
-      location: z.string().min(1),
-      url: blankAsMissing(z.url().optional()),
-    }),
+    z.object({ ...newsBase, ...eventFields, kind: z.literal("conference") }),
+    z.object({ ...newsBase, ...eventFields, kind: z.literal("public-event") }),
     z.object({
       ...newsBase,
       kind: z.literal("interview"),

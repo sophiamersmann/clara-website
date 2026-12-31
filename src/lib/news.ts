@@ -4,7 +4,8 @@ export type NewsItem = CollectionEntry<"news">;
 export type NewsKind = NewsItem["data"]["kind"];
 
 export const NEWS_KINDS: Record<NewsKind, { label: string }> = {
-  event: { label: "Event" },
+  conference: { label: "Conference" },
+  "public-event": { label: "Public event" },
   publication: { label: "New publication" },
   interview: { label: "Interview" },
   post: { label: "New post" },
@@ -31,7 +32,8 @@ export function newsLink({ data }: NewsItem): string | undefined {
       return `/queere-geschichten/${data.story.id}`;
     case "publication":
       return `/publications#${data.publication.id}`;
-    case "event":
+    case "conference":
+    case "public-event":
     case "interview":
       return data.url;
     default: {

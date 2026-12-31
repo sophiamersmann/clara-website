@@ -76,8 +76,10 @@ content:
         required: true
         options:
           values:
-            - name: event
-              label: Event
+            - name: conference
+              label: Conference
+            - name: public-event
+              label: Public event
             - name: interview
               label: Interview
             - name: publication
@@ -101,11 +103,11 @@ content:
       - name: location
         label: Location
         type: string
-        description: Events only, and required for them.
+        description: Conferences and public events only, and required for them.
       - name: url
         label: Link
         type: string
-        description: Events and interviews only. Optional, the full link starting with https://
+        description: Conferences, public events and interviews only. Optional, the full link starting with https://
       - name: publication
         label: Publication
         type: string

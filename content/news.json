@@ -1,7 +1,7 @@
 [
   {
     "id": "haus-am-dom",
-    "kind": "event",
+    "kind": "public-event",
     "date": "2027-02-12",
     "title": "Public talk: 'Celebrating Galentinesday' mit Şeyda Kurt & Clara Rosa Schwarz",
     "text": "Was meint, in Beziehung zu leben?\nWie sieht ein Miteinander auf Augenhöhe aus?\nNeben romantischen und familiären Beziehungen lassen sich Freund*innenschaften als Räume gegenseitiger Fürsorge begreifen.\nWir sprechen über ihren Wert für das gesellschaftliche Miteinander und hinterfragen dabei patriarchale Grundannahmen.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "cornelia-goethe-2026",
-    "kind": "event",
+    "kind": "public-event",
     "date": "2026-10-27",
     "title": "Stone Butch Blues: Queeres Erinnern zwischen Aktivismus, Übersetzung und Archiv",
     "text": "Invited panel discussion at the Cornelia Goethe Centre.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "queering-barbie-2025",
-    "kind": "event",
+    "kind": "conference",
     "date": "2025-06-20",
     "title": "Frau, Femme, Trans? Barbies artifizieller Körper und Femininität",
     "text": "Talk at the conference Plastik von Gewicht. Queering Barbie.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "bundesverband-trans-2024",
-    "kind": "event",
+    "kind": "conference",
     "date": "2024-11-02",
     "title": "Feinbergs Femmes: Wie Femmes in Stone Butch Blues füreinander und andere sorgen",
     "text": "Panel discussion at the Bundesverband Trans* conference.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "queer-second-cities-2023",
-    "kind": "event",
+    "kind": "conference",
     "date": "2023-08-30",
     "title": "Bursting the Bubble: Queer Space Making in Times of Lockdown",
     "text": "Talk at the conference Queer Second Cities.",
@@ -48,7 +48,7 @@
   },
   {
     "id": "stone-butch-blues-30-2023",
-    "kind": "event",
+    "kind": "conference",
     "date": "2023-05-05",
     "title": "Feinberg's Femmes. How Femmes Care in Stone Butch Blues",
     "text": "Talk at the conference 30 Jahre Stone Butch Blues – Erinnerungen und Perspektiven.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "lse-gender-2022",
-    "kind": "event",
+    "kind": "conference",
     "date": "2022-10-03",
     "title": "I just really miss my friends: Pandemic Affects and Friendship Research",
     "text": "Talk at the Research/er/ed Workshop of LSE Gender.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "loneliness-network-2022",
-    "kind": "event",
+    "kind": "conference",
     "date": "2022-04-03",
     "title": "Queer Sociality and Friendship During the Covid-19 Pandemic",
     "text": "Talk at the Research Forum of the Early Career Researchers in Loneliness Network.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "durham-2021",
-    "kind": "event",
+    "kind": "conference",
     "date": "2021-09-24",
     "title": "Considerations of Queer Sociality During the Covid-19 Pandemic",
     "text": "Talk at the conference Feminisms in the Age of Covid-19 and Beyond.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "vienna-2021",
-    "kind": "event",
+    "kind": "conference",
     "date": "2021-09-20",
     "title": "Unsichtbare Freund:innen – Queere Nähe außerhalb der Paarbeziehung",
     "text": "Talk at the conference Ambivalente Unsichtbarkeiten.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "willst-du-mit-mir-gehen-2021",
-    "kind": "event",
+    "kind": "conference",
     "date": "2021-09-08",
     "title": "Entwicklungen von queerer Freund:innenschaft in der Corona-Pandemie",
     "text": "Talk at the conference Willst du mit mir gehen.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "en-gender-2021",
-    "kind": "event",
+    "kind": "conference",
     "date": "2021-08-06",
     "title": "Friendship as Method in Times of Covid-19",
     "text": "Talk at the conference En-Gender 2021.",
