@@ -45,7 +45,7 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 | `content/about.md` | The About text on the About page |
 | `content/publications.json` | The Publications page |
 | `content/news.json` | The News page and the latest three items on the About page |
-| `src/assets/images/` | Uploaded images. Content refers to them as `/images/<file>`; the site resizes them and converts them to AVIF and WebP when it builds. |
+| `src/assets/images/` | Uploaded images. Content refers to them as `/src/assets/images/<file>`; the site resizes them and converts them to AVIF and WebP when it builds. |
 | `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
 | `content/privacy.md` | Body text of the Privacy page |
 | `content/queere-geschichten.md` | Intro at the top of Queere Geschichte(n): text, cover image, link |
@@ -54,7 +54,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Edit the profile
 
-`content/profile.json` is one object. `photo` (a path under `/images/`), `photoAlt` and `mastodon` are optional.
+`content/profile.json` is one object. `photo` (a path under `/src/assets/images/`), `photoAlt` and `mastodon` are optional.
 
 ```json
 {
@@ -130,7 +130,7 @@ Create a Markdown file in `content/geschichten/`. The file name becomes the addr
 title: Die Freundin, a magazine and its readers
 date: 2026-05-10
 link: https://example.org/optional-link
-image: /images/optional-image.jpg
+image: /src/assets/images/optional-image.jpg
 ---
 
 The story text starts here. Use ## for section headings.
