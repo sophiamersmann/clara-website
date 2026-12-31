@@ -48,6 +48,8 @@ When you add a field to a content file, add it to `.pages.yml` too. Pages CMS re
 | `content/geschichten/*.md` | One file per story under Queere Geschichte(n). The file name is the URL. |
 | `content/legal-notice.md` | Body text of the Legal notice page. Name and address come from `profile.json`. |
 | `content/privacy.md` | Body text of the Privacy page |
+| `content/queere-geschichten.md` | Intro at the top of Queere Geschichte(n): text, cover image, link |
+| `public/images/` | Uploaded images, such as the book cover |
 
 Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses lowercase letters, digits, and hyphens.
 

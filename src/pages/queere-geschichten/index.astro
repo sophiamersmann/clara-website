@@ -2,15 +2,30 @@
 import Base from "../../layouts/Base.astro";
 import { loadStories, readingMinutes } from "../../lib/geschichten";
 import { formatDate } from "../../lib/news";
+import { intro, IntroText } from "../../lib/geschichtenIntro";
 
 const stories = await loadStories();
 ---
 
-<Base title="Queere Geschichte(n)" description="Short pieces about people, places and documents from the queer past.">
-  <header class="intro">
-    <h1 class="page-title">Queere Geschichte(n)</h1>
-    <p>Short pieces about people, places and documents from the queer past, written for anyone curious.</p>
+<Base title="Queere Geschichte(n)" description="A volume on queer, lesbian and trans literature following Leslie Feinberg's Stone Butch Blues.">
+  <header class="heading">
+    <h1 class="page-title">
+      {intro.title}
+      {intro.subtitle && <span class="subtitle">{intro.subtitle}</span>}
+    </h1>
+    <p class="editors">{intro.editors}</p>
   </header>
+  <section class:list={["intro", { "has-cover": intro.cover }]}>
+    {intro.cover && (
+      <a class="cover" href={intro.link}>
+        <img src={intro.cover} alt={intro.coverAlt} width="160" />
+      </a>
+    )}
+    <div class="text">
+      <div class="prose"><IntroText /></div>
+      <a class="more" href={intro.link}>{intro.linkText}</a>
+    </div>
+  </section>
   <ul class="stories">
     {stories.map((story) => (
       <li class="story">
@@ -24,8 +39,19 @@ const stories = await loadStories();
 </Base>
 
 <style>
-  .intro { display: flex; flex-direction: column; gap: 12px; }
-  .intro p { color: #44444f; max-width: 60ch; }
+  .heading { display: flex; flex-direction: column; gap: 12px; }
+  .subtitle { display: block; margin-top: 6px; font-size: 0.62em; font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; color: var(--muted); }
+  .editors { font-size: 15px; color: var(--muted); }
+  .intro { display: grid; gap: 24px; margin-bottom: 16px; }
+  .intro.has-cover { grid-template-columns: 160px 1fr; align-items: start; }
+  .cover img { display: block; width: 100%; height: auto; box-shadow: 0 1px 4px rgb(0 0 0 / 0.15); }
+  .text { display: flex; flex-direction: column; gap: 16px; }
+  .text .prose { font-size: 17px; }
+  .more { color: var(--accent); font-weight: 500; text-underline-offset: 3px; }
+  @media (max-width: 560px) {
+    .intro.has-cover { grid-template-columns: 1fr; }
+    .cover { width: 140px; }
+  }
   .story { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-block: 22px; }
   .meta { font-size: 13px; font-weight: 500; color: var(--accent); }
   .story h2 {

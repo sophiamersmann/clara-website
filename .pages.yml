@@ -2,6 +2,10 @@ settings:
   commit:
     identity: user
 
+media:
+  input: public/images
+  output: /images
+
 content:
   - name: profile
     label: Profile
@@ -171,6 +175,50 @@ content:
         label: Link
         type: string
         description: Optional. The full link starting with https://
+
+  - name: geschichten-intro
+    label: Queere Geschichte(n) intro
+    type: file
+    path: content/queere-geschichten.md
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: Book title
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtitle
+        type: string
+      - name: editors
+        label: Editors line
+        type: string
+        required: true
+        description: Shown under the title, for example "Edited by Jara Schmidt and Clara Rosa Schwarz".
+      - name: cover
+        label: Book cover
+        type: image
+        description: Clicking the cover opens the link below.
+      - name: coverAlt
+        label: Cover description
+        type: string
+        required: true
+        description: Read out by screen readers in place of the image.
+      - name: link
+        label: Link
+        type: string
+        required: true
+        description: The full link starting with https://
+      - name: linkText
+        label: Link text
+        type: string
+        required: true
+      - name: body
+        label: Text
+        type: rich-text
+        description: The paragraph at the top of the Queere Geschichte(n) page.
+        options:
+          format: markdown
+          media: false
 
   - name: geschichten
     label: Queere Geschichte(n)
