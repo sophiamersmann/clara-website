@@ -71,7 +71,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Add a publication
 
-Add an object to the list in `content/publications.json`. `kind` is `book`, `article`, `review`, or `general`. `url` is optional and turns the title into a link. `status` is optional: leave it out for published work, or set it to `in press`, `under review`, or `submitted`. Published work needs a `year`; for the others it is optional.
+Add an object to the list in `content/publications.json`. `kind` is `book`, `article`, `review`, or `general`. `url` is optional and turns the title into a link. `status` is optional: leave it out for published work, or set it to `in press`, `under review`, or `submitted`. Published work needs a `year`. For the others it is optional, but an entry without a year is not shown.
 
 ```json
 {
@@ -84,7 +84,7 @@ Add an object to the list in `content/publications.json`. `kind` is `book`, `art
 }
 ```
 
-The page groups entries by `kind`. Within a group, unpublished work comes first, then the rest by `year`, newest first.
+The page groups entries by `year`, newest first, and shows `kind` as a tag. Within a year, unpublished work comes first.
 
 ## Add a news item
 

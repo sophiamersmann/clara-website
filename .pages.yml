@@ -161,7 +161,7 @@ content:
       - name: year
         label: Year
         type: number
-        description: Required once published. Optional otherwise.
+        description: Required once published. Entries without a year are not shown on the site.
       - name: title
         label: Title
         type: string
