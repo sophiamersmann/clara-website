@@ -1,5 +1,7 @@
 ---
-title: "Minnie Bruce Pratt: Reading at Conference 30 Years of Stone Butch Blues"
+title: >-
+  Minnie Bruce Pratt: Keynote Lecture and Reading of "S/He" at 30 Years of Stone
+  Butch Blues Conference
 date: 2023-06-23
 link: https://www.youtube.com/watch?v=N9l4fix5eYw
 image: /images/minnie-bruce-pratt-reading.jpg
