@@ -29,6 +29,8 @@ const newsBase = {
   date: z.coerce.date(),
   title: z.string(),
   text: z.string(),
+  image: blankAsMissing(z.string().optional()),
+  imageAlt: blankAsMissing(z.string().optional()),
 };
 
 const eventFields = {
@@ -44,6 +46,11 @@ const news = defineCollection({
     z.object({
       ...newsBase,
       kind: z.literal("interview"),
+      url: blankAsMissing(z.url().optional()),
+    }),
+    z.object({
+      ...newsBase,
+      kind: z.literal("announcement"),
       url: blankAsMissing(z.url().optional()),
     }),
     z.object({

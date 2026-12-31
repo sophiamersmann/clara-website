@@ -88,12 +88,12 @@ The page groups entries by `year`, newest first, and shows `kind` as a tag. With
 
 ## Add a news item
 
-Add an object to the list in `content/news.json`. Every item has `id`, `kind`, `date`, `title`, and `text`. The other fields depend on `kind`:
+Add an object to the list in `content/news.json`. Every item has `id`, `kind`, `date`, `title`, and `text`, and optionally an `image` with an `imageAlt` description. The other fields depend on `kind`:
 
 | `kind` | Extra fields | Link on the page |
 | --- | --- | --- |
 | `conference`, `public-event` | `location` (required), `url` (optional) | `url`, if given |
-| `interview` | `url` (optional) | `url`, if given |
+| `interview`, `announcement` | `url` (optional) | `url`, if given |
 | `publication` | `publication` (required) | The matching entry on the Publications page |
 | `post` | `story` (required) | The matching story page |
 

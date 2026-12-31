@@ -82,6 +82,8 @@ content:
               label: Public event
             - name: interview
               label: Interview
+            - name: announcement
+              label: Announcement
             - name: publication
               label: New publication
             - name: post
@@ -100,6 +102,14 @@ content:
         label: Text
         type: text
         required: true
+      - name: image
+        label: Image
+        type: image
+        description: Optional. Shown under the text.
+      - name: imageAlt
+        label: Image description
+        type: string
+        description: What the image shows, read out by screen readers. Leave empty if the image is decorative.
       - name: location
         label: Location
         type: string
@@ -107,7 +117,7 @@ content:
       - name: url
         label: Link
         type: string
-        description: Conferences, public events and interviews only. Optional, the full link starting with https://
+        description: Conferences, public events, interviews and announcements only. Optional, the full link starting with https://
       - name: publication
         label: Publication
         type: string

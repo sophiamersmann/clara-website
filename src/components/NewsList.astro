@@ -1,5 +1,5 @@
 ---
-import { NEWS_KINDS, formatDate, newsLink, type NewsItem } from "../lib/news";
+import { NEWS_KINDS, formatDate, isUpcoming, isoDay, newsLink, type NewsItem } from "../lib/news";
 
 interface Props {
   items: NewsItem[];
@@ -13,18 +13,32 @@ const { items } = Astro.props;
     const href = newsLink(item);
     return (
       <li class="news-item">
-        <time class="meta" datetime={item.data.date.toISOString().slice(0, 10)}>{formatDate(item.data.date)}</time>
+        <time class="meta" datetime={isoDay(item.data.date)}>{formatDate(item.data.date)}</time>
         <div class="news-body">
-          <div class="tags"><span class="tag">{NEWS_KINDS[item.data.kind].label}</span></div>
+          <div class="tags">
+            <span class="tag">{NEWS_KINDS[item.data.kind].label}</span>
+            {isUpcoming(item.data.date) && <span class="tag outline" data-upcoming-until={isoDay(item.data.date)}>Upcoming</span>}
+          </div>
           <p class="entry-title">
             {href ? <a href={href} rel={href.startsWith("/") ? undefined : "noopener"}>{item.data.title}</a> : item.data.title}
           </p>
           <p class="entry-text news-text">{item.data.text}</p>
+          {item.data.image && (
+            <img class="news-image" src={item.data.image} alt={item.data.imageAlt ?? ""} loading="lazy" />
+          )}
         </div>
       </li>
     );
   })}
 </ul>
+
+<script>
+  // The site is only rebuilt when content changes, so a tag set at build time can go stale. Drop it once the day has passed.
+  const today = new Date().toLocaleDateString("sv");
+  for (const tag of document.querySelectorAll<HTMLElement>("[data-upcoming-until]")) {
+    if (tag.dataset.upcomingUntil! < today) tag.remove();
+  }
+</script>
 
 <style>
   .news-item {
@@ -38,6 +52,7 @@ const { items } = Astro.props;
   .news-body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
   .tags { margin-bottom: 10px; }
   .news-text { margin-top: 4px; }
+  .news-image { display: block; width: 100%; max-width: 300px; height: auto; margin-top: 14px; border-radius: 4px; }
 
   @media (max-width: 760px) {
     .news-item { grid-template-columns: 1fr; gap: 6px; }

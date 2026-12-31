@@ -8,6 +8,7 @@ export const NEWS_KINDS: Record<NewsKind, { label: string }> = {
   "public-event": { label: "Public event" },
   publication: { label: "New publication" },
   interview: { label: "Interview" },
+  announcement: { label: "Announcement" },
   post: { label: "New post" },
 };
 
@@ -35,6 +36,7 @@ export function newsLink({ data }: NewsItem): string | undefined {
     case "conference":
     case "public-event":
     case "interview":
+    case "announcement":
       return data.url;
     default: {
       const unreachable: never = data;
@@ -51,6 +53,12 @@ const dateFormat = new Intl.DateTimeFormat("en-GB", {
 });
 
 export const formatDate = (date: Date) => dateFormat.format(date);
+
+/** The item's date as YYYY-MM-DD. News dates are stored as UTC midnight. */
+export const isoDay = (date: Date) => date.toISOString().slice(0, 10);
+
+/** Today and later count as upcoming, judged when the site is built. */
+export const isUpcoming = (date: Date, today = new Date()) => isoDay(date) >= isoDay(today);
 
 export function groupByYear(items: NewsItem[]): { year: number; items: NewsItem[] }[] {
   const groups: { year: number; items: NewsItem[] }[] = [];
