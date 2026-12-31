@@ -1,10 +1,10 @@
 [
   {
-    "id": "haus-am-dom-2027",
+    "id": "haus-am-dom",
     "kind": "event",
     "date": "2027-02-12",
-    "title": "Public lecture: Friendship and Love in Patriarchy",
-    "text": "An invited public lecture.",
+    "title": "Public lecture: Friendship in Patriarchy",
+    "text": "tbc",
     "location": "Haus am Dom"
   },
   {
@@ -12,7 +12,7 @@
     "kind": "event",
     "date": "2026-10-27",
     "title": "Stone Butch Blues: Queeres Erinnern zwischen Aktivismus, Übersetzung und Archiv",
-    "text": "Invited talk in the Cornelia Goethe Centre lecture series.",
+    "text": "Invited panel discussion at the Cornelia Goethe Centre.",
     "location": "Goethe University Frankfurt"
   },
   {
@@ -24,27 +24,19 @@
     "location": "University of Hamburg"
   },
   {
-    "id": "edinburgh-2025",
-    "kind": "event",
-    "date": "2025-04-01",
-    "title": "Doing Friendship in Times of Crisis: Lockdown and the Digital",
-    "text": "Talk at the conference Friendship: Continuities and Social Change.",
-    "location": "University of Edinburgh"
-  },
-  {
     "id": "bundesverband-trans-2024",
     "kind": "event",
     "date": "2024-11-02",
     "title": "Feinbergs Femmes: Wie Femmes in Stone Butch Blues füreinander und andere sorgen",
-    "text": "Talk at the Fachtag of the Bundesverband Trans*.",
+    "text": "Panel discussion at the Bundesverband Trans* conference.",
     "location": "Fachtag Bundesverband Trans*"
   },
   {
     "id": "wdr-cosmo-2023",
     "kind": "interview",
     "date": "2023-07-28",
-    "title": "WDR Cosmo on the International Day of Friendship",
-    "text": "A radio contribution on friendship."
+    "title": "WDR Cosmo on International Friendship Day",
+    "text": "Radio interview on the importance of friendship."
   },
   {
     "id": "radio-corax-2022",
