@@ -19,10 +19,8 @@ const geschichten = defineCollection({
   loader: glob({ pattern: "*.md", base: "content/geschichten" }),
   schema: z.object({
     title: z.string(),
-    place: z.string(),
-    era: z.coerce.string(),
     date: z.coerce.date(),
-    teaser: z.string(),
+    link: blankAsMissing(z.url().optional()),
   }),
 });
 

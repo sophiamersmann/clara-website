@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { loadStories, readingMinutes } from "../../lib/geschichten";
 import { formatDate } from "../../lib/news";
 import { intro, IntroText } from "../../lib/geschichtenIntro";
+import { linkLabel } from "../../lib/geschichten";
 
 const stories = await loadStories();
 ---
@@ -29,9 +30,8 @@ const stories = await loadStories();
   <ul class="stories">
     {stories.map((story) => (
       <li class="story">
-        <p class="meta">{story.data.place} · {story.data.era}</p>
         <h2><a href={`/queere-geschichten/${story.id}`}>{story.data.title}</a></h2>
-        <p class="teaser">{story.data.teaser}</p>
+        {story.data.link && <a class="ext" href={story.data.link}>{linkLabel(story.data.link)} ↗</a>}
         <p class="foot">{formatDate(story.data.date)} · {readingMinutes(story.body ?? "")} min read</p>
       </li>
     ))}
@@ -53,7 +53,7 @@ const stories = await loadStories();
     .cover { width: 140px; }
   }
   .story { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-block: 22px; }
-  .meta { font-size: 13px; font-weight: 500; color: var(--accent); }
+  .ext { align-self: flex-start; font-size: 15px; font-weight: 500; color: var(--accent); text-underline-offset: 3px; }
   .story h2 {
     font-size: 22px;
     font-weight: 600;
@@ -64,6 +64,5 @@ const stories = await loadStories();
   }
   .story h2 a { text-decoration: none; }
   .story h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .teaser { color: #44444f; }
   .foot { font-size: 13px; color: var(--muted); }
 </style>

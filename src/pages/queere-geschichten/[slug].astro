@@ -1,7 +1,7 @@
 ---
 import { render } from "astro:content";
 import Base from "../../layouts/Base.astro";
-import { loadStories } from "../../lib/geschichten";
+import { linkLabel, loadStories } from "../../lib/geschichten";
 import { formatDate } from "../../lib/news";
 
 export async function getStaticPaths() {
@@ -12,15 +12,16 @@ const { story } = Astro.props;
 const { Content } = await render(story);
 ---
 
-<Base title={story.data.title} description={story.data.teaser}>
+<Base title={story.data.title}>
   <article class="article">
     <header class="head">
-      <p class="meta">{story.data.place} · {story.data.era} · {formatDate(story.data.date)}</p>
+      <p class="meta">{formatDate(story.data.date)}</p>
       <h1 class="page-title">{story.data.title}</h1>
     </header>
     <div class="prose">
       <Content />
     </div>
+    {story.data.link && <a class="ext" href={story.data.link}>{linkLabel(story.data.link)} ↗</a>}
     <a class="back" href="/queere-geschichten">← All stories</a>
   </article>
 </Base>
@@ -29,5 +30,6 @@ const { Content } = await render(story);
   .article { display: flex; flex-direction: column; gap: 32px; }
   .head { display: flex; flex-direction: column; gap: 10px; }
   .meta { font-size: 13px; font-weight: 500; color: var(--accent); }
+  .ext { align-self: flex-start; font-size: 15px; font-weight: 500; color: var(--accent); }
   .back { align-self: flex-start; font-size: 15px; font-weight: 500; color: var(--accent); }
 </style>

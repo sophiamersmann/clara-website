@@ -229,7 +229,7 @@ content:
       template: "{primary}.md"
       field: create
     view:
-      fields: [title, place, date]
+      fields: [title, date]
       primary: title
       sort: [date, title]
       default:
@@ -240,26 +240,16 @@ content:
         label: Title
         type: string
         required: true
-      - name: place
-        label: Place
-        type: string
-        required: true
-      - name: era
-        label: Period
-        type: string
-        required: true
-        description: For example 1920s or 1924–1933.
       - name: date
         label: Date published
         type: date
         required: true
         options:
           format: yyyy-MM-dd
-      - name: teaser
-        label: Teaser
-        type: text
-        required: true
-        description: One or two sentences shown on the list page.
+      - name: link
+        label: Link
+        type: string
+        description: Optional. The full link starting with https://
       - name: body
         label: Text
         type: rich-text
