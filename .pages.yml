@@ -39,7 +39,7 @@ content:
             type: string
             list: true
             required: true
-            description: One line per entry. Shown on the About page and in the legal notice.
+            description: One line per entry. Shown in the legal notice.
 
   - name: about
     label: About text

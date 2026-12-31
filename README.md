@@ -55,7 +55,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Edit the profile
 
-`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, shown on the About page and in the legal notice.
+`content/profile.json` is one object. `mastodon` is optional. `address` is a list of lines, shown in the legal notice.
 
 ```json
 {
