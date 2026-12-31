@@ -149,6 +149,8 @@ content:
               label: "Peer-reviewed article"
             - name: article
               label: "Article"
+            - name: review
+              label: "Review"
             - name: blog-post
               label: "Blog post"
       - name: status

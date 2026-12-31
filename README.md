@@ -71,7 +71,7 @@ Dates are written `YYYY-MM-DD`. Each `id` is unique within its file and uses low
 
 ## Add a publication
 
-Add an object to the list in `content/publications.json`. `kind` is `monograph`, `edited-volume-contributor`, `edited-volume-editor`, `peer-reviewed-article`, `article`, or `blog-post`. `url` is optional and turns the title into a link. `status` is optional: leave it out for published work, or set it to `in press`, `under review`, or `submitted`. Published work needs a `year`. For the others it is optional, but an entry without a year is not shown.
+Add an object to the list in `content/publications.json`. `kind` is `monograph`, `edited-volume-contributor`, `edited-volume-editor`, `peer-reviewed-article`, `article`, `review`, or `blog-post`. `url` is optional and turns the title into a link. `status` is optional: leave it out for published work, or set it to `in press`, `under review`, or `submitted`. Published work needs a `year`. For the others it is optional, but an entry without a year is not shown.
 
 ```json
 {

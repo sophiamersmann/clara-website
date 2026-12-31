@@ -10,7 +10,8 @@ export const PUBLICATION_KINDS: Record<PublicationKind, { label: string; order: 
   "edited-volume-editor": { label: "Edited volume: editor", order: 2 },
   "peer-reviewed-article": { label: "Peer-reviewed article", order: 3 },
   article: { label: "Article", order: 4 },
-  "blog-post": { label: "Blog post", order: 5 },
+  review: { label: "Review", order: 5 },
+  "blog-post": { label: "Blog post", order: 6 },
 };
 
 export const PUBLICATION_STATUSES: Record<PublicationStatus, { label: string; order: number }> = {
