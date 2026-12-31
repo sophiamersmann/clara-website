@@ -225,9 +225,7 @@ content:
     type: collection
     path: content/geschichten
     format: yaml-frontmatter
-    filename:
-      template: "{primary}.md"
-      field: create
+    filename: "{primary}.md"
     view:
       fields: [title, date]
       primary: title
