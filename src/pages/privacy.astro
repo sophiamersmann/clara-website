@@ -1,11 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
 import { Content } from "../../content/privacy.md";
+import { profile } from "../lib/profile";
+
+const { name, contact } = profile;
 ---
 
 <Base title="Privacy">
   <h1 class="page-title">Privacy</h1>
   <div class="prose">
+    <p>
+      Responsible for this site: {name}, <a href={`mailto:${contact.email}`}>{contact.email}</a>
+    </p>
     <Content />
   </div>
 </Base>

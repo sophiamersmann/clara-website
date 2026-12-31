@@ -1,13 +1,7 @@
-This is placeholder text. Replace it with a reviewed privacy policy before the site goes live.
-
 ## Hosting
 
-The site is hosted by Vercel. When you open a page, the host's servers record technical data in server logs, such as your IP address, the page requested and the time. This is needed to deliver the site.
+This site is hosted by Vercel Inc., USA. When you open a page, Vercel's servers automatically record technical data in log files: your IP address, the page you requested, the date and time, and your browser and operating system. This is needed to deliver the site and keep it secure (Art. 6(1)(f) GDPR). The logs are deleted after a short time. Vercel participates in the EU–US Data Privacy Framework. More in [Vercel's privacy policy](https://vercel.com/legal/privacy-policy).
 
-## What the site does not do
+## No cookies, no tracking
 
-The site sets no cookies and has no analytics or tracking. It loads no external fonts and no external scripts. All fonts are served from the site itself.
-
-## Your rights
-
-To ask about your data or to request correction or deletion, write to the email address on the legal notice page.
+This site sets no cookies, uses no analytics or tracking, and loads nothing from other websites. Links to other sites, such as YouTube, only connect you to them when you click them.
